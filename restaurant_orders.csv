@@ -1,0 +1,1201 @@
+order_id,order_date,branch,order_type,category,menu_item,quantity,unit_price,discount_pct,total_amount,payment_method,staff_id,wait_time_minutes,customer_rating
+ORD-00001,2025-10-16,Makati,Dine-in,Side Dish,Mashed Potato,5,95.85,5,455.29,GCash,Staff_027,29,1.1
+ORD-00002,2024-04-24,Quezon City,Delivery,Beverage,Milkshake,4,149.75,10,539.1,GCash,Staff_008,51,
+ORD-00003,2024-01-26,BGC,Dine-in,Main Course,Beef Steak,4,482.31,15,1639.85,GCash,Staff_015,6,3.6
+ORD-00004,2024-10-08,Mandaluyong,Delivery,Dessert,Ice Cream,2,155.71,0,311.42,Maya,Staff_009,49,
+ORD-00005,2024-09-07,Alabang,Delivery,Side Dish,Mashed Potato,2,113.72,0,227.44,Credit Card,Staff_019,32,4.1
+ORD-00006,2024-08-16,Alabang,Dine-in,Beverage,Iced Tea,4,107.32,0,429.28,Maya,Staff_027,28,3.8
+ORD-00007,2024-05-22,Pasig,Dine-in,Dessert,Tiramisu,5,166.95,10,751.27,Maya,Staff_002,8,3.6
+ORD-00008,2024-04-14,Pasig,Takeout,Beverage,Soda,2,67.47,0,134.94,Credit Card,Staff_015,49,4.7
+ORD-00009,2025-11-23,Pasig,Dine-in,Side Dish,French Fries,5,116.24,0,581.2,Debit Card,Staff_020,11,3.8
+ORD-00010,2025-07-12,Makati,Takeout,Main Course,Grilled Chicken,2,302.28,5,574.33,Credit Card,Staff_015,47,4.1
+ORD-00011,2024-03-30,BGC,Dine-in,Side Dish,Steamed Rice,5,79.17,5,376.06,Maya,Staff_016,42,2.5
+ORD-00012,2025-08-27,Alabang,Takeout,Main Course,Grilled Chicken,6,590.37,15,3010.89,GCash,Staff_019,9,2.0
+ORD-00013,2025-03-08,Alabang,Delivery,Appetizer,Chicken Wings,5,191.13,0,955.65,Maya,Staff_014,35,1.3
+ORD-00014,2024-02-02,Quezon City,Takeout,Dessert,Ice Cream,3,141.08,0,423.24,Cash,Staff_003,58,1.7
+ORD-00015,2024-01-31,Pasig,Delivery,Appetizer,Soup of the Day,2,179.83,0,359.66,Debit Card,Staff_006,43,3.2
+ORD-00016,2024-04-05,BGC,Takeout,Main Course,Pasta Carbonara,6,380.5,15,1940.55,Cash,Staff_001,60,3.6
+ORD-00017,2024-08-11,BGC,Delivery,Beverage,Coffee,6,114.33,0,685.98,Maya,Staff_018,15,1.4
+ORD-00018,2024-08-26,BGC,Dine-in,Main Course,Beef Steak,3,343.44,0,1030.32,Debit Card,Staff_015,6,
+ORD-00019,2025-06-01,Quezon City,Takeout,Main Course,Pork Ribs,4,627.42,15,2133.23,GCash,Staff_018,14,1.1
+ORD-00020,2025-09-08,Alabang,Takeout,Beverage,Soda,5,76.33,0,381.65,Cash,Staff_021,28,3.6
+ORD-00021,2024-01-28,Quezon City,Dine-in,Appetizer,Garlic Bread,5,172.42,0,862.1,Credit Card,Staff_002,14,2.1
+ORD-00022,2025-07-28,Alabang,Delivery,Dessert,Chocolate Cake,1,104.17,10,93.75,Debit Card,Staff_029,10,3.3
+ORD-00023,2024-07-22,Mandaluyong,Delivery,Main Course,Grilled Chicken,2,292.26,0,584.52,GCash,Staff_012,20,2.6
+ORD-00024,2025-10-27,Quezon City,Dine-in,Main Course,Salmon Fillet,4,429.83,20,1375.46,GCash,Staff_016,9,1.0
+ORD-00025,2025-12-19,Alabang,Takeout,Dessert,Ice Cream,4,130.82,0,523.28,GCash,Staff_028,5,3.1
+ORD-00026,2025-07-12,Makati,Takeout,Main Course,Salmon Fillet,2,298.29,15,507.09,GCash,Staff_023,41,2.2
+ORD-00027,2025-03-05,Makati,Takeout,Dessert,Chocolate Cake,1,136.58,0,136.58,Maya,Staff_005,58,4.8
+ORD-00028,2024-08-13,BGC,Takeout,Dessert,Ice Cream,1,190.14,5,180.63,Maya,Staff_003,57,4.4
+ORD-00029,2025-04-04,Mandaluyong,Dine-in,Dessert,Tiramisu,2,148.75,20,238.0,Cash,Staff_022,31,
+ORD-00030,2025-08-26,Alabang,Dine-in,Beverage,Fresh Juice,5,115.6,0,578.0,Credit Card,Staff_012,14,2.2
+ORD-00031,2024-10-11,Mandaluyong,Takeout,Appetizer,Caesar Salad,5,182.3,10,820.35,Debit Card,Staff_003,53,1.2
+ORD-00032,2024-01-07,Pasig,Delivery,Appetizer,Soup of the Day,6,90.85,0,545.1,Debit Card,Staff_024,16,2.2
+ORD-00033,2024-06-12,Alabang,Delivery,Side Dish,French Fries,4,130.76,0,523.04,Credit Card,Staff_009,35,3.5
+ORD-00034,2025-12-15,Quezon City,Dine-in,Beverage,Fresh Juice,2,96.51,0,193.02,Debit Card,Staff_019,52,4.5
+ORD-00035,2025-03-08,Alabang,Takeout,Side Dish,Coleslaw,5,120.47,0,602.35,GCash,Staff_009,13,1.6
+ORD-00036,2024-12-14,BGC,Dine-in,Appetizer,Caesar Salad,1,152.4,5,144.78,Debit Card,Staff_029,52,
+ORD-00037,2024-10-11,BGC,Delivery,Appetizer,Caesar Salad,2,105.8,15,179.86,Maya,Staff_024,38,1.3
+ORD-00038,2024-06-08,Quezon City,Dine-in,Appetizer,Garlic Bread,4,182.79,0,731.16,Maya,Staff_001,49,4.9
+ORD-00039,2024-08-08,Alabang,Delivery,Main Course,Salmon Fillet,5,309.33,0,1546.65,Cash,Staff_023,24,1.1
+ORD-00040,2024-12-10,Makati,Dine-in,Side Dish,Mixed Veggies,5,121.12,15,514.76,GCash,Staff_020,35,
+ORD-00041,2024-04-14,BGC,Takeout,Beverage,Iced Tea,1,176.21,5,167.4,Debit Card,Staff_016,31,1.8
+ORD-00042,2024-04-04,BGC,Dine-in,Side Dish,Coleslaw,5,89.62,10,403.29,Maya,Staff_014,51,4.5
+ORD-00043,2025-01-24,Quezon City,Delivery,Appetizer,Garlic Bread,5,85.87,15,364.95,Credit Card,Staff_023,26,1.9
+ORD-00044,2024-04-09,Pasig,Takeout,Beverage,Coffee,1,95.86,10,86.27,Maya,Staff_025,33,
+ORD-00045,2025-01-02,BGC,Takeout,Side Dish,Mixed Veggies,1,132.01,20,105.61,Debit Card,Staff_005,55,1.1
+ORD-00046,2024-12-18,Makati,Takeout,Appetizer,Chicken Wings,4,100.86,15,342.92,Credit Card,Staff_013,46,3.6
+ORD-00047,2025-09-10,Alabang,Delivery,Appetizer,Soup of the Day,6,194.25,15,990.67,Maya,Staff_007,49,1.2
+ORD-00048,2024-09-27,Pasig,Delivery,Beverage,Fresh Juice,2,162.55,0,325.1,Debit Card,Staff_022,5,1.4
+ORD-00049,2024-02-14,Pasig,Delivery,Dessert,Cheesecake,5,162.27,5,770.78,Cash,Staff_015,23,1.3
+ORD-00050,2025-04-15,Quezon City,Delivery,Beverage,Coffee,5,126.01,0,630.05,Cash,Staff_010,12,3.4
+ORD-00051,2025-07-03,Makati,Dine-in,Dessert,Leche Flan,1,102.31,10,92.08,Maya,Staff_018,14,
+ORD-00052,2024-05-07,BGC,Delivery,Main Course,Beef Steak,6,290.76,0,1744.56,Credit Card,Staff_023,8,4.2
+ORD-00053,2025-01-22,Quezon City,Delivery,Beverage,Iced Tea,6,155.26,5,884.98,Credit Card,Staff_022,46,4.9
+ORD-00054,2024-03-21,Makati,Takeout,Dessert,Leche Flan,4,105.79,0,423.16,Cash,Staff_010,7,4.9
+ORD-00055,2025-07-19,BGC,Dine-in,Side Dish,Steamed Rice,5,56.17,10,252.77,Debit Card,Staff_011,43,3.4
+ORD-00056,2024-10-27,Alabang,Takeout,Appetizer,Soup of the Day,4,173.72,0,694.88,GCash,Staff_008,53,
+ORD-00057,2025-10-05,Makati,Dine-in,Main Course,Pork Ribs,3,338.92,5,965.92,Credit Card,Staff_019,16,2.7
+ORD-00058,2025-09-25,Mandaluyong,Delivery,Beverage,Fresh Juice,1,83.78,10,75.4,Credit Card,Staff_026,37,2.8
+ORD-00059,2025-01-05,Quezon City,Delivery,Dessert,Chocolate Cake,6,142.08,0,852.48,Maya,Staff_029,15,4.2
+ORD-00060,2025-08-14,Pasig,Takeout,Side Dish,Coleslaw,5,118.63,0,593.15,Debit Card,Staff_017,5,1.1
+ORD-00061,2024-07-15,Mandaluyong,Dine-in,Dessert,Leche Flan,4,211.88,15,720.39,Maya,Staff_014,30,
+ORD-00062,2025-12-22,Makati,Delivery,Beverage,Milkshake,2,70.08,0,140.16,GCash,Staff_005,58,1.4
+ORD-00063,2024-03-12,Pasig,Delivery,Dessert,Ice Cream,4,166.2,10,598.32,Credit Card,Staff_025,32,4.2
+ORD-00064,2024-02-16,BGC,Delivery,Beverage,Fresh Juice,4,170.09,10,612.32,Maya,Staff_018,48,1.8
+ORD-00065,2025-11-08,Pasig,Dine-in,Dessert,Cheesecake,3,99.75,15,254.36,Debit Card,Staff_022,34,2.6
+ORD-00066,2024-08-21,Makati,Delivery,Appetizer,Soup of the Day,5,199.66,20,798.64,GCash,Staff_019,40,1.2
+ORD-00067,2024-10-23,Makati,Delivery,Beverage,Coffee,6,83.73,0,502.38,GCash,Staff_011,50,3.4
+ORD-00068,2024-03-22,Makati,Dine-in,Beverage,Milkshake,6,137.52,20,660.1,GCash,Staff_028,58,4.1
+ORD-00069,2024-08-26,Mandaluyong,Dine-in,Main Course,Pork Ribs,5,573.72,0,2868.6,Cash,Staff_001,21,3.2
+ORD-00070,2024-04-13,Alabang,Dine-in,Appetizer,Caesar Salad,1,91.04,0,91.04,GCash,Staff_020,41,3.1
+ORD-00071,2025-01-24,Quezon City,Delivery,Beverage,Coffee,4,161.67,15,549.68,Debit Card,Staff_002,37,4.5
+ORD-00072,2024-10-11,BGC,Takeout,Side Dish,Mashed Potato,2,130.89,15,222.51,Debit Card,Staff_023,24,3.5
+ORD-00073,2025-04-09,Mandaluyong,Dine-in,Dessert,Ice Cream,3,105.93,10,286.01,Debit Card,Staff_025,50,1.8
+ORD-00074,2025-10-12,Mandaluyong,Delivery,Side Dish,Steamed Rice,4,144.23,0,576.92,Maya,Staff_012,19,4.9
+ORD-00075,2025-01-08,BGC,Dine-in,Dessert,Tiramisu,2,96.58,5,183.5,Credit Card,Staff_019,32,1.6
+ORD-00076,2024-06-15,BGC,Takeout,Dessert,Leche Flan,1,210.14,20,168.11,Maya,Staff_004,15,
+ORD-00077,2025-01-14,Makati,Takeout,Main Course,Beef Steak,3,423.26,0,1269.78,Maya,Staff_025,22,2.7
+ORD-00078,2024-12-29,Makati,Dine-in,Beverage,Iced Tea,5,146.93,15,624.45,Maya,Staff_003,10,4.6
+ORD-00079,2024-08-02,Quezon City,Takeout,Dessert,Leche Flan,5,154.5,10,695.25,GCash,Staff_020,38,
+ORD-00080,2025-11-17,Alabang,Dine-in,Main Course,Pasta Carbonara,4,403.09,0,1612.36,Maya,Staff_003,29,1.7
+ORD-00081,2024-09-30,Quezon City,Delivery,Side Dish,Steamed Rice,3,92.67,0,278.01,Credit Card,Staff_017,13,1.5
+ORD-00082,2025-12-19,Pasig,Takeout,Main Course,Pasta Carbonara,2,391.58,0,783.16,Credit Card,Staff_014,52,3.4
+ORD-00083,2025-11-30,Pasig,Takeout,Side Dish,Coleslaw,1,140.83,10,126.75,Maya,Staff_024,18,4.0
+ORD-00084,2025-10-25,Alabang,Dine-in,Beverage,Soda,6,93.0,10,502.2,GCash,Staff_006,30,1.4
+ORD-00085,2024-03-14,Quezon City,Dine-in,Dessert,Leche Flan,6,147.98,15,754.7,Cash,Staff_024,44,
+ORD-00086,2025-09-15,Mandaluyong,Delivery,Appetizer,Chicken Wings,1,97.84,0,97.84,Debit Card,Staff_007,8,2.5
+ORD-00087,2025-10-12,Quezon City,Dine-in,Side Dish,Mixed Veggies,5,111.41,0,557.05,GCash,Staff_008,19,
+ORD-00088,2024-06-24,Alabang,Delivery,Dessert,Chocolate Cake,5,170.21,0,851.05,Maya,Staff_020,30,
+ORD-00089,2025-06-30,Pasig,Delivery,Appetizer,Garlic Bread,1,157.67,20,126.14,Credit Card,Staff_025,16,4.7
+ORD-00090,2024-09-07,Quezon City,Delivery,Appetizer,Garlic Bread,5,139.87,0,699.35,Cash,Staff_025,57,2.5
+ORD-00091,2024-06-16,Quezon City,Dine-in,Side Dish,Steamed Rice,1,138.28,15,117.54,Maya,Staff_006,52,3.5
+ORD-00092,2025-04-18,Pasig,Dine-in,Dessert,Chocolate Cake,4,152.27,0,609.08,Debit Card,Staff_027,40,1.5
+ORD-00093,2025-01-23,Makati,Takeout,Appetizer,Caesar Salad,6,90.53,20,434.54,Maya,Staff_006,43,1.4
+ORD-00094,2024-10-03,Quezon City,Dine-in,Main Course,Pasta Carbonara,2,403.21,0,806.42,Maya,Staff_001,58,1.7
+ORD-00095,2025-10-17,Quezon City,Takeout,Main Course,Pork Ribs,6,417.69,5,2380.83,Maya,Staff_021,9,2.2
+ORD-00096,2025-12-05,Alabang,Delivery,Dessert,Ice Cream,3,173.54,5,494.59,Credit Card,Staff_030,57,3.6
+ORD-00097,2025-07-24,Quezon City,Delivery,Beverage,Coffee,4,155.66,0,622.64,Cash,Staff_016,49,3.2
+ORD-00098,2024-08-12,Mandaluyong,Dine-in,Main Course,Salmon Fillet,3,349.66,5,996.53,Debit Card,Staff_024,34,
+ORD-00099,2025-12-02,Alabang,Delivery,Side Dish,Coleslaw,1,149.41,15,127.0,Credit Card,Staff_004,35,1.9
+ORD-00100,2024-11-28,Mandaluyong,Dine-in,Dessert,Chocolate Cake,2,160.68,20,257.09,Credit Card,Staff_011,25,2.1
+ORD-00101,2024-02-27,Pasig,Dine-in,Appetizer,Garlic Bread,4,82.34,15,279.96,Debit Card,Staff_003,46,2.0
+ORD-00102,2024-08-22,Makati,Takeout,Main Course,Pork Ribs,6,403.0,15,2055.3,Debit Card,Staff_004,46,1.9
+ORD-00103,2024-02-02,Quezon City,Delivery,Dessert,Cheesecake,5,182.74,0,913.7,Debit Card,Staff_013,30,4.6
+ORD-00104,2024-11-19,Alabang,Takeout,Dessert,Ice Cream,3,152.36,0,457.08,Cash,Staff_019,57,1.2
+ORD-00105,2025-02-14,Mandaluyong,Delivery,Beverage,Fresh Juice,3,153.77,20,369.05,Debit Card,Staff_023,29,3.0
+ORD-00106,2024-10-01,Alabang,Takeout,Appetizer,Spring Rolls,5,121.28,0,606.4,Debit Card,Staff_022,15,2.9
+ORD-00107,2024-03-08,Alabang,Delivery,Appetizer,Soup of the Day,4,147.88,0,591.52,Maya,Staff_013,8,2.0
+ORD-00108,2024-08-04,Makati,Delivery,Appetizer,Spring Rolls,5,118.59,0,592.95,Cash,Staff_026,56,2.6
+ORD-00109,2025-08-03,BGC,Dine-in,Side Dish,French Fries,3,77.04,0,231.12,GCash,Staff_014,28,2.2
+ORD-00110,2024-11-18,Pasig,Delivery,Dessert,Cheesecake,5,93.39,0,466.95,Debit Card,Staff_013,46,
+ORD-00111,2024-08-05,BGC,Takeout,Side Dish,Coleslaw,3,109.71,20,263.3,Credit Card,Staff_023,32,2.8
+ORD-00112,2025-11-02,Alabang,Takeout,Side Dish,French Fries,6,52.93,10,285.82,Credit Card,Staff_016,17,2.9
+ORD-00113,2025-05-26,BGC,Delivery,Dessert,Cheesecake,4,195.39,10,703.4,Debit Card,Staff_005,22,2.6
+ORD-00114,2025-02-09,Quezon City,Delivery,Appetizer,Soup of the Day,2,113.71,0,227.42,Maya,Staff_028,11,3.8
+ORD-00115,2025-10-20,Pasig,Dine-in,Dessert,Cheesecake,4,195.13,10,702.47,Cash,Staff_011,11,1.3
+ORD-00116,2025-04-14,Makati,Takeout,Beverage,Fresh Juice,5,116.6,10,524.7,GCash,Staff_006,9,2.2
+ORD-00117,2024-05-26,BGC,Dine-in,Dessert,Ice Cream,5,136.47,10,614.12,Cash,Staff_004,28,3.5
+ORD-00118,2024-09-28,Mandaluyong,Takeout,Dessert,Cheesecake,4,165.92,0,663.68,Debit Card,Staff_010,43,1.3
+ORD-00119,2024-05-22,Alabang,Delivery,Main Course,Grilled Chicken,2,343.1,10,617.58,Maya,Staff_012,54,1.2
+ORD-00120,2024-09-09,Alabang,Takeout,Beverage,Milkshake,3,79.15,0,237.45,Debit Card,Staff_006,59,1.4
+ORD-00121,2025-07-28,Pasig,Takeout,Main Course,Pasta Carbonara,5,349.14,0,1745.7,Debit Card,Staff_023,26,1.2
+ORD-00122,2025-07-05,Quezon City,Delivery,Appetizer,Chicken Wings,5,108.94,15,463.0,Credit Card,Staff_014,6,3.2
+ORD-00123,2024-09-26,BGC,Takeout,Appetizer,Garlic Bread,4,144.04,0,576.16,Credit Card,Staff_029,20,4.1
+ORD-00124,2025-08-21,Alabang,Delivery,Beverage,Iced Tea,3,154.95,0,464.85,Maya,Staff_009,23,2.0
+ORD-00125,2025-03-14,Makati,Takeout,Side Dish,Mixed Veggies,3,123.71,0,371.13,GCash,Staff_016,15,3.9
+ORD-00126,2025-08-20,BGC,Delivery,Dessert,Chocolate Cake,5,189.33,15,804.65,Credit Card,Staff_003,39,4.0
+ORD-00127,2025-02-12,Pasig,Takeout,Main Course,Grilled Chicken,3,629.12,20,1509.89,Credit Card,Staff_006,11,2.1
+ORD-00128,2025-01-05,Alabang,Takeout,Beverage,Milkshake,6,129.08,5,735.76,Maya,Staff_009,9,1.3
+ORD-00129,2024-08-12,Makati,Dine-in,Main Course,Salmon Fillet,4,643.07,0,2572.28,Credit Card,Staff_013,18,3.0
+ORD-00130,2024-05-21,Quezon City,Dine-in,Dessert,Ice Cream,6,140.49,10,758.65,GCash,Staff_007,43,3.1
+ORD-00131,2025-06-05,Alabang,Dine-in,Side Dish,Mixed Veggies,2,143.52,20,229.63,Credit Card,Staff_008,5,2.5
+ORD-00132,2025-05-20,Alabang,Takeout,Main Course,Salmon Fillet,6,646.62,10,3491.75,GCash,Staff_012,53,4.5
+ORD-00133,2024-04-03,Mandaluyong,Takeout,Beverage,Fresh Juice,1,80.85,5,76.81,Cash,Staff_021,24,
+ORD-00134,2024-02-18,Pasig,Takeout,Dessert,Ice Cream,6,120.75,15,615.82,Cash,Staff_021,17,4.8
+ORD-00135,2024-04-22,Mandaluyong,Takeout,Dessert,Leche Flan,2,131.34,15,223.28,Credit Card,Staff_003,40,1.4
+ORD-00136,2024-06-05,BGC,Dine-in,Side Dish,Mixed Veggies,4,123.81,0,495.24,Debit Card,Staff_011,17,4.5
+ORD-00137,2025-10-04,Quezon City,Delivery,Beverage,Coffee,6,103.05,0,618.3,Maya,Staff_015,45,4.9
+ORD-00138,2024-06-12,Alabang,Takeout,Dessert,Chocolate Cake,2,166.9,20,267.04,Maya,Staff_025,7,2.7
+ORD-00139,2025-11-27,Quezon City,Dine-in,Main Course,Beef Steak,1,531.38,5,504.81,Credit Card,Staff_004,20,1.3
+ORD-00140,2025-03-08,Quezon City,Dine-in,Appetizer,Chicken Wings,2,122.2,5,232.18,Debit Card,Staff_017,22,3.1
+ORD-00141,2025-09-02,Pasig,Takeout,Beverage,Coffee,5,128.12,5,608.57,Maya,Staff_009,10,2.4
+ORD-00142,2024-03-06,Mandaluyong,Takeout,Main Course,Grilled Chicken,4,306.84,0,1227.36,Credit Card,Staff_001,41,3.7
+ORD-00143,2025-01-29,Pasig,Delivery,Side Dish,Mixed Veggies,3,144.84,0,434.52,Credit Card,Staff_029,41,3.3
+ORD-00144,2025-01-25,Quezon City,Dine-in,Side Dish,French Fries,5,133.67,0,668.35,Maya,Staff_020,7,2.0
+ORD-00145,2025-09-02,Quezon City,Takeout,Dessert,Chocolate Cake,5,195.35,0,976.75,Debit Card,Staff_002,41,2.2
+ORD-00146,2025-04-24,BGC,Delivery,Side Dish,French Fries,6,147.04,0,882.24,Cash,Staff_018,55,2.1
+ORD-00147,2025-06-25,Makati,Takeout,Appetizer,Spring Rolls,6,145.05,5,826.78,Debit Card,Staff_002,35,1.6
+ORD-00148,2024-09-14,Mandaluyong,Delivery,Main Course,Salmon Fillet,6,320.22,20,1537.06,GCash,Staff_022,7,1.7
+ORD-00149,2025-07-20,Mandaluyong,Dine-in,Beverage,Coffee,1,64.56,0,64.56,Credit Card,Staff_012,8,1.5
+ORD-00150,2024-01-12,Alabang,Takeout,Dessert,Tiramisu,2,97.3,0,194.6,Credit Card,Staff_004,25,2.8
+ORD-00151,2025-11-27,Quezon City,Takeout,Beverage,Milkshake,4,132.2,5,502.36,Maya,Staff_006,10,3.2
+ORD-00152,2024-04-27,Mandaluyong,Delivery,Main Course,Grilled Chicken,6,257.97,0,1547.82,Cash,Staff_001,24,4.9
+ORD-00153,2025-11-29,Makati,Takeout,Appetizer,Chicken Wings,1,137.36,15,116.76,Cash,Staff_017,5,3.2
+ORD-00154,2025-07-03,Pasig,Delivery,Main Course,Pasta Carbonara,1,382.69,15,325.29,Cash,Staff_001,27,1.5
+ORD-00155,2024-09-30,Pasig,Dine-in,Main Course,Pork Ribs,2,495.65,0,991.3,Maya,Staff_001,53,3.0
+ORD-00156,2025-10-18,Mandaluyong,Dine-in,Dessert,Chocolate Cake,4,194.84,20,623.49,Debit Card,Staff_011,23,4.7
+ORD-00157,2024-12-14,Quezon City,Takeout,Beverage,Coffee,5,100.89,0,504.45,Maya,Staff_013,30,
+ORD-00158,2024-04-24,Quezon City,Takeout,Main Course,Pork Ribs,4,320.98,0,1283.92,Maya,Staff_010,37,2.2
+ORD-00159,2024-10-27,Makati,Delivery,Main Course,Grilled Chicken,1,570.97,0,570.97,Cash,Staff_001,17,4.0
+ORD-00160,2025-03-21,Makati,Dine-in,Appetizer,Spring Rolls,1,184.19,5,174.98,Maya,Staff_026,25,3.9
+ORD-00161,2024-06-10,Pasig,Takeout,Side Dish,Mixed Veggies,3,55.96,20,134.3,GCash,Staff_029,53,1.4
+ORD-00162,2025-04-09,Alabang,Dine-in,Appetizer,Caesar Salad,2,97.73,10,175.91,Debit Card,Staff_019,30,1.6
+ORD-00163,2024-01-04,BGC,Delivery,Beverage,Iced Tea,3,144.56,5,412.0,Cash,Staff_019,51,2.6
+ORD-00164,2024-09-26,Pasig,Takeout,Beverage,Coffee,1,77.0,15,65.45,Debit Card,Staff_012,27,1.4
+ORD-00165,2025-05-27,Alabang,Takeout,Dessert,Leche Flan,5,104.42,0,522.1,Debit Card,Staff_028,13,1.8
+ORD-00166,2024-07-01,BGC,Delivery,Side Dish,Mashed Potato,1,102.63,20,82.1,Cash,Staff_003,49,4.1
+ORD-00167,2025-06-03,Mandaluyong,Takeout,Beverage,Milkshake,6,103.79,5,591.6,Maya,Staff_006,48,
+ORD-00168,2024-04-18,Quezon City,Takeout,Side Dish,Mashed Potato,4,57.25,0,229.0,Maya,Staff_007,11,4.8
+ORD-00169,2025-10-02,Mandaluyong,Takeout,Appetizer,Caesar Salad,4,164.54,5,625.25,Cash,Staff_021,26,2.3
+ORD-00170,2024-11-01,Mandaluyong,Takeout,Beverage,Coffee,5,139.46,5,662.43,GCash,Staff_020,31,2.4
+ORD-00171,2025-10-16,Alabang,Takeout,Main Course,Grilled Chicken,6,484.41,20,2325.17,Maya,Staff_016,52,2.7
+ORD-00172,2025-06-03,BGC,Takeout,Beverage,Soda,5,100.39,0,501.95,Cash,Staff_006,37,2.1
+ORD-00173,2025-09-15,Quezon City,Takeout,Side Dish,French Fries,3,82.26,10,222.1,GCash,Staff_018,11,2.8
+ORD-00174,2024-07-22,Pasig,Dine-in,Beverage,Fresh Juice,6,177.1,15,903.21,Maya,Staff_007,37,4.6
+ORD-00175,2024-06-05,Quezon City,Takeout,Dessert,Ice Cream,5,185.21,20,740.84,Debit Card,Staff_012,56,2.2
+ORD-00176,2025-01-17,Makati,Takeout,Main Course,Pasta Carbonara,1,424.75,5,403.51,Maya,Staff_004,54,2.7
+ORD-00177,2024-06-14,Quezon City,Delivery,Dessert,Leche Flan,2,173.1,15,294.27,Maya,Staff_028,14,2.2
+ORD-00178,2025-07-06,Makati,Dine-in,Appetizer,Soup of the Day,6,138.46,0,830.76,Cash,Staff_022,6,
+ORD-00179,2025-06-27,Pasig,Takeout,Beverage,Coffee,4,98.07,5,372.67,Cash,Staff_030,42,
+ORD-00180,2024-01-01,Makati,Delivery,Beverage,Coffee,4,144.86,10,521.5,Credit Card,Staff_005,55,2.1
+ORD-00181,2025-09-05,BGC,Dine-in,Appetizer,Soup of the Day,1,147.44,15,125.32,GCash,Staff_020,29,3.8
+ORD-00182,2024-11-27,Quezon City,Takeout,Dessert,Chocolate Cake,2,205.65,10,370.17,Debit Card,Staff_012,35,4.3
+ORD-00183,2025-05-15,Mandaluyong,Takeout,Main Course,Salmon Fillet,6,495.48,10,2675.59,Cash,Staff_019,42,1.2
+ORD-00184,2024-01-20,Makati,Takeout,Dessert,Ice Cream,5,136.39,10,613.76,Credit Card,Staff_006,60,2.2
+ORD-00185,2024-04-24,Makati,Dine-in,Side Dish,Coleslaw,3,116.55,10,314.69,GCash,Staff_029,59,4.2
+ORD-00186,2025-01-06,Pasig,Delivery,Dessert,Chocolate Cake,2,195.88,15,333.0,Maya,Staff_015,7,4.8
+ORD-00187,2024-11-10,Quezon City,Dine-in,Main Course,Beef Steak,1,401.35,15,341.15,GCash,Staff_023,23,3.7
+ORD-00188,2024-09-02,Makati,Delivery,Beverage,Milkshake,5,148.08,20,592.32,Credit Card,Staff_028,15,3.0
+ORD-00189,2024-02-29,Pasig,Dine-in,Dessert,Tiramisu,5,128.29,0,641.45,Credit Card,Staff_029,14,
+ORD-00190,2024-09-03,Quezon City,Delivery,Appetizer,Chicken Wings,5,101.32,10,455.94,Maya,Staff_025,48,4.9
+ORD-00191,2025-08-03,Alabang,Dine-in,Main Course,Beef Steak,6,250.72,0,1504.32,Credit Card,Staff_006,34,3.3
+ORD-00192,2024-03-21,Makati,Delivery,Beverage,Fresh Juice,2,144.24,5,274.06,GCash,Staff_017,10,2.9
+ORD-00193,2024-03-28,Makati,Delivery,Main Course,Grilled Chicken,5,479.13,5,2275.87,Cash,Staff_005,45,3.9
+ORD-00194,2025-05-12,Quezon City,Takeout,Appetizer,Caesar Salad,2,182.09,20,291.34,GCash,Staff_027,10,1.7
+ORD-00195,2024-03-11,BGC,Dine-in,Side Dish,Coleslaw,6,127.08,0,762.48,Cash,Staff_027,50,2.8
+ORD-00196,2025-06-29,Quezon City,Delivery,Main Course,Pasta Carbonara,1,476.99,0,476.99,Maya,Staff_015,19,1.2
+ORD-00197,2024-05-08,Quezon City,Delivery,Main Course,Salmon Fillet,3,322.83,10,871.64,Maya,Staff_001,18,4.6
+ORD-00198,2024-05-11,Mandaluyong,Dine-in,Dessert,Tiramisu,2,131.37,10,236.47,Credit Card,Staff_020,56,
+ORD-00199,2025-11-06,Alabang,Delivery,Appetizer,Chicken Wings,6,177.06,5,1009.24,GCash,Staff_002,48,4.7
+ORD-00200,2025-05-01,Mandaluyong,Dine-in,Appetizer,Soup of the Day,1,153.37,15,130.36,GCash,Staff_030,46,1.7
+ORD-00201,2025-07-16,BGC,Takeout,Side Dish,Steamed Rice,2,113.96,0,227.92,GCash,Staff_018,14,1.7
+ORD-00202,2024-06-18,Makati,Dine-in,Appetizer,Spring Rolls,1,92.49,10,83.24,Maya,Staff_029,54,4.3
+ORD-00203,2024-09-28,Alabang,Delivery,Main Course,Pasta Carbonara,3,448.47,5,1278.14,GCash,Staff_026,50,3.8
+ORD-00204,2025-06-24,Quezon City,Takeout,Side Dish,Coleslaw,4,83.12,10,299.23,Maya,Staff_004,15,
+ORD-00205,2025-09-13,BGC,Takeout,Appetizer,Spring Rolls,3,89.34,20,214.42,GCash,Staff_026,37,1.1
+ORD-00206,2025-03-09,Alabang,Delivery,Side Dish,Coleslaw,6,84.68,15,431.87,Debit Card,Staff_030,38,2.9
+ORD-00207,2024-08-04,BGC,Dine-in,Appetizer,Spring Rolls,4,118.34,0,473.36,GCash,Staff_010,51,1.7
+ORD-00208,2025-07-06,Pasig,Delivery,Appetizer,Caesar Salad,4,156.34,0,625.36,Debit Card,Staff_030,43,1.9
+ORD-00209,2025-12-07,Mandaluyong,Dine-in,Dessert,Chocolate Cake,5,215.2,0,1076.0,Cash,Staff_010,46,3.2
+ORD-00210,2024-07-24,Makati,Delivery,Appetizer,Soup of the Day,2,178.6,5,339.34,Credit Card,Staff_004,38,4.7
+ORD-00211,2025-12-31,Quezon City,Dine-in,Side Dish,Mixed Veggies,5,117.0,5,555.75,Credit Card,Staff_012,54,4.7
+ORD-00212,2024-11-15,BGC,Takeout,Main Course,Grilled Chicken,1,541.71,0,541.71,Debit Card,Staff_022,26,3.8
+ORD-00213,2025-02-12,Makati,Delivery,Dessert,Ice Cream,6,133.65,20,641.52,GCash,Staff_006,33,4.6
+ORD-00214,2025-11-18,Pasig,Dine-in,Appetizer,Spring Rolls,6,81.37,20,390.58,Cash,Staff_019,55,2.2
+ORD-00215,2025-10-27,Quezon City,Dine-in,Appetizer,Caesar Salad,1,105.16,0,105.16,Credit Card,Staff_017,13,4.4
+ORD-00216,2025-01-17,BGC,Delivery,Side Dish,Mashed Potato,1,119.32,5,113.35,GCash,Staff_006,26,2.2
+ORD-00217,2025-03-24,Alabang,Takeout,Dessert,Cheesecake,5,135.56,0,677.8,Debit Card,Staff_029,23,1.3
+ORD-00218,2025-06-13,Alabang,Delivery,Appetizer,Caesar Salad,3,174.44,5,497.15,GCash,Staff_004,28,
+ORD-00219,2025-04-07,Pasig,Dine-in,Main Course,Pasta Carbonara,6,538.17,0,3229.02,GCash,Staff_016,44,1.2
+ORD-00220,2024-05-03,Pasig,Takeout,Main Course,Salmon Fillet,5,269.26,10,1211.67,GCash,Staff_007,59,
+ORD-00221,2024-09-10,Pasig,Dine-in,Appetizer,Caesar Salad,5,132.59,0,662.95,Credit Card,Staff_020,32,4.6
+ORD-00222,2024-08-18,Makati,Takeout,Main Course,Beef Steak,3,417.86,15,1065.54,Debit Card,Staff_005,7,
+ORD-00223,2024-03-06,Quezon City,Takeout,Dessert,Chocolate Cake,3,111.62,10,301.37,GCash,Staff_020,50,4.1
+ORD-00224,2024-12-12,Quezon City,Takeout,Appetizer,Soup of the Day,3,129.68,0,389.04,Maya,Staff_030,54,1.8
+ORD-00225,2024-01-22,Mandaluyong,Dine-in,Side Dish,French Fries,2,138.18,5,262.54,Maya,Staff_011,48,
+ORD-00226,2025-08-25,Quezon City,Delivery,Dessert,Ice Cream,5,135.66,20,542.64,GCash,Staff_015,29,4.8
+ORD-00227,2025-07-21,BGC,Delivery,Main Course,Salmon Fillet,2,400.14,15,680.24,Credit Card,Staff_030,20,4.4
+ORD-00228,2024-08-23,Mandaluyong,Dine-in,Appetizer,Spring Rolls,4,179.46,5,681.95,Credit Card,Staff_022,18,1.3
+ORD-00229,2025-08-25,Pasig,Dine-in,Dessert,Chocolate Cake,4,192.53,0,770.12,Credit Card,Staff_018,44,3.9
+ORD-00230,2024-08-13,Alabang,Dine-in,Main Course,Beef Steak,5,481.22,15,2045.18,Debit Card,Staff_027,43,4.0
+ORD-00231,2024-01-08,Quezon City,Dine-in,Appetizer,Chicken Wings,1,170.99,10,153.89,GCash,Staff_013,9,1.4
+ORD-00232,2024-03-13,Mandaluyong,Delivery,Beverage,Soda,3,87.07,0,261.21,Maya,Staff_026,14,4.4
+ORD-00233,2025-12-25,BGC,Dine-in,Side Dish,Steamed Rice,2,95.13,0,190.26,GCash,Staff_015,41,3.4
+ORD-00234,2025-10-08,Alabang,Delivery,Main Course,Salmon Fillet,4,569.68,20,1822.98,Credit Card,Staff_004,45,1.4
+ORD-00235,2024-03-01,BGC,Takeout,Main Course,Pork Ribs,5,263.37,10,1185.16,Cash,Staff_022,36,2.7
+ORD-00236,2024-08-22,Quezon City,Takeout,Beverage,Milkshake,1,62.41,15,53.05,Credit Card,Staff_018,11,4.0
+ORD-00237,2024-03-10,BGC,Dine-in,Beverage,Milkshake,5,91.34,10,411.03,Debit Card,Staff_003,56,1.4
+ORD-00238,2024-02-02,Pasig,Dine-in,Dessert,Leche Flan,1,103.61,0,103.61,GCash,Staff_011,5,2.4
+ORD-00239,2024-12-04,Mandaluyong,Takeout,Side Dish,Steamed Rice,5,84.18,5,399.85,Credit Card,Staff_008,14,1.2
+ORD-00240,2024-03-13,BGC,Takeout,Side Dish,Coleslaw,3,138.79,5,395.55,Debit Card,Staff_012,54,2.5
+ORD-00241,2025-06-10,Quezon City,Dine-in,Main Course,Beef Steak,3,314.36,0,943.08,Cash,Staff_005,60,2.2
+ORD-00242,2024-08-31,Quezon City,Dine-in,Beverage,Milkshake,1,69.0,5,65.55,GCash,Staff_008,24,2.6
+ORD-00243,2024-10-12,Makati,Delivery,Side Dish,Steamed Rice,5,144.18,0,720.9,GCash,Staff_027,40,1.3
+ORD-00244,2025-11-16,Quezon City,Delivery,Appetizer,Soup of the Day,3,197.36,0,592.08,Debit Card,Staff_016,60,2.5
+ORD-00245,2025-05-12,Mandaluyong,Dine-in,Side Dish,Coleslaw,5,83.8,5,398.05,Debit Card,Staff_007,56,3.0
+ORD-00246,2024-08-07,Alabang,Dine-in,Main Course,Pork Ribs,5,644.11,10,2898.5,Maya,Staff_026,55,3.1
+ORD-00247,2025-07-06,Pasig,Takeout,Side Dish,Mashed Potato,3,139.32,15,355.27,Maya,Staff_013,10,2.6
+ORD-00248,2024-05-15,Mandaluyong,Delivery,Dessert,Cheesecake,6,181.59,0,1089.54,Debit Card,Staff_002,36,4.6
+ORD-00249,2025-08-07,BGC,Dine-in,Beverage,Milkshake,4,111.76,5,424.69,Credit Card,Staff_012,11,
+ORD-00250,2025-08-13,Pasig,Takeout,Main Course,Beef Steak,4,511.45,0,2045.8,GCash,Staff_002,34,3.4
+ORD-00251,2025-04-29,Pasig,Delivery,Main Course,Pasta Carbonara,5,492.93,0,2464.65,Credit Card,Staff_030,25,4.4
+ORD-00252,2024-09-05,Makati,Takeout,Beverage,Milkshake,4,112.1,0,448.4,Debit Card,Staff_030,15,3.9
+ORD-00253,2025-04-29,BGC,Dine-in,Beverage,Coffee,2,66.43,15,112.93,Debit Card,Staff_016,23,4.2
+ORD-00254,2025-02-20,Mandaluyong,Delivery,Beverage,Iced Tea,3,99.73,15,254.31,GCash,Staff_026,15,3.7
+ORD-00255,2024-07-13,Pasig,Takeout,Main Course,Pork Ribs,4,639.76,15,2175.18,Debit Card,Staff_027,9,3.0
+ORD-00256,2024-04-06,Alabang,Dine-in,Beverage,Coffee,6,109.11,20,523.73,GCash,Staff_030,22,1.4
+ORD-00257,2024-04-09,Quezon City,Dine-in,Beverage,Milkshake,4,126.49,0,505.96,Maya,Staff_022,41,1.9
+ORD-00258,2025-11-05,Mandaluyong,Dine-in,Main Course,Pork Ribs,5,620.23,15,2635.98,Maya,Staff_023,28,
+ORD-00259,2025-03-17,Alabang,Delivery,Main Course,Pasta Carbonara,1,466.05,15,396.14,Credit Card,Staff_025,27,3.0
+ORD-00260,2024-12-28,Alabang,Delivery,Dessert,Tiramisu,4,175.88,0,703.52,Debit Card,Staff_027,10,2.5
+ORD-00261,2025-03-09,Quezon City,Delivery,Side Dish,Steamed Rice,1,79.74,0,79.74,Maya,Staff_019,9,3.5
+ORD-00262,2025-02-24,Pasig,Delivery,Appetizer,Garlic Bread,3,91.51,0,274.53,Credit Card,Staff_004,16,3.6
+ORD-00263,2025-04-23,Quezon City,Takeout,Main Course,Pasta Carbonara,1,407.16,15,346.09,Maya,Staff_028,50,1.8
+ORD-00264,2024-02-25,Pasig,Dine-in,Appetizer,Spring Rolls,4,145.96,5,554.65,Maya,Staff_017,54,2.0
+ORD-00265,2025-11-20,Pasig,Dine-in,Dessert,Cheesecake,6,153.82,15,784.48,Cash,Staff_003,34,3.2
+ORD-00266,2025-10-31,Pasig,Delivery,Side Dish,French Fries,2,55.45,0,110.9,Cash,Staff_022,21,1.1
+ORD-00267,2025-10-23,Pasig,Delivery,Side Dish,Steamed Rice,6,50.38,0,302.28,GCash,Staff_021,35,1.5
+ORD-00268,2024-04-10,Pasig,Delivery,Side Dish,Steamed Rice,6,58.76,10,317.3,Credit Card,Staff_011,21,2.5
+ORD-00269,2024-03-03,Makati,Dine-in,Dessert,Leche Flan,2,197.11,15,335.09,GCash,Staff_030,53,
+ORD-00270,2025-02-16,Mandaluyong,Dine-in,Beverage,Fresh Juice,3,135.01,5,384.78,Credit Card,Staff_017,33,4.4
+ORD-00271,2024-12-13,Makati,Delivery,Side Dish,French Fries,4,98.03,15,333.3,Credit Card,Staff_019,46,1.7
+ORD-00272,2024-04-21,Pasig,Delivery,Side Dish,Mashed Potato,3,59.7,20,143.28,Credit Card,Staff_019,13,3.9
+ORD-00273,2024-09-11,Makati,Takeout,Dessert,Cheesecake,5,116.9,10,526.05,GCash,Staff_023,12,3.3
+ORD-00274,2024-07-15,BGC,Dine-in,Beverage,Coffee,5,136.58,10,614.61,Debit Card,Staff_018,41,3.7
+ORD-00275,2024-07-13,Mandaluyong,Delivery,Side Dish,French Fries,1,147.71,0,147.71,Cash,Staff_017,36,4.4
+ORD-00276,2025-07-03,Quezon City,Takeout,Side Dish,Mixed Veggies,6,97.36,5,554.95,Credit Card,Staff_013,7,3.0
+ORD-00277,2025-04-04,BGC,Takeout,Beverage,Milkshake,3,73.86,10,199.42,GCash,Staff_025,28,2.4
+ORD-00278,2024-05-23,Mandaluyong,Takeout,Main Course,Beef Steak,2,563.95,5,1071.51,Maya,Staff_018,59,1.1
+ORD-00279,2025-03-08,Mandaluyong,Delivery,Main Course,Pasta Carbonara,3,438.38,0,1315.14,Maya,Staff_021,23,2.5
+ORD-00280,2024-07-06,Quezon City,Delivery,Side Dish,Steamed Rice,1,139.49,20,111.59,Debit Card,Staff_007,30,3.5
+ORD-00281,2024-10-12,BGC,Dine-in,Appetizer,Garlic Bread,4,111.8,0,447.2,Cash,Staff_010,31,
+ORD-00282,2025-04-18,Mandaluyong,Takeout,Beverage,Fresh Juice,6,137.02,0,822.12,Debit Card,Staff_011,59,2.6
+ORD-00283,2024-09-12,Mandaluyong,Takeout,Beverage,Soda,6,106.5,10,575.1,Credit Card,Staff_005,44,2.0
+ORD-00284,2024-03-18,Mandaluyong,Takeout,Appetizer,Caesar Salad,3,124.52,20,298.85,Credit Card,Staff_015,48,4.6
+ORD-00285,2025-03-29,Quezon City,Dine-in,Beverage,Coffee,1,105.77,15,89.9,GCash,Staff_025,13,1.5
+ORD-00286,2025-07-17,Makati,Dine-in,Dessert,Leche Flan,5,114.26,20,457.04,Cash,Staff_007,33,
+ORD-00287,2024-04-10,Pasig,Takeout,Beverage,Iced Tea,2,65.35,0,130.7,Maya,Staff_010,28,
+ORD-00288,2024-02-21,BGC,Delivery,Beverage,Milkshake,4,112.77,0,451.08,Cash,Staff_021,37,4.6
+ORD-00289,2025-10-29,Pasig,Delivery,Beverage,Fresh Juice,3,91.61,20,219.86,GCash,Staff_014,59,
+ORD-00290,2025-07-07,Alabang,Takeout,Main Course,Grilled Chicken,3,584.83,0,1754.49,Debit Card,Staff_013,44,4.9
+ORD-00291,2024-01-16,Makati,Takeout,Dessert,Leche Flan,2,163.35,0,326.7,Cash,Staff_014,25,2.3
+ORD-00292,2024-04-05,Pasig,Takeout,Beverage,Coffee,5,78.14,20,312.56,GCash,Staff_013,28,1.4
+ORD-00293,2024-08-30,Mandaluyong,Takeout,Dessert,Cheesecake,3,180.54,15,460.38,Debit Card,Staff_003,10,3.0
+ORD-00294,2024-06-19,Pasig,Dine-in,Dessert,Cheesecake,2,102.57,0,205.14,Debit Card,Staff_016,48,2.2
+ORD-00295,2025-02-20,Makati,Dine-in,Dessert,Chocolate Cake,6,176.86,5,1008.1,Debit Card,Staff_001,31,3.5
+ORD-00296,2025-05-12,Makati,Takeout,Appetizer,Caesar Salad,6,176.98,0,1061.88,Cash,Staff_016,37,3.1
+ORD-00297,2025-05-07,Makati,Delivery,Beverage,Fresh Juice,2,109.68,0,219.36,Cash,Staff_004,33,2.2
+ORD-00298,2024-08-06,Quezon City,Takeout,Main Course,Salmon Fillet,4,552.58,15,1878.77,Maya,Staff_011,21,3.5
+ORD-00299,2025-02-14,Alabang,Takeout,Main Course,Salmon Fillet,6,341.01,20,1636.85,Debit Card,Staff_018,48,3.3
+ORD-00300,2024-03-01,Makati,Takeout,Main Course,Beef Steak,2,274.39,5,521.34,Debit Card,Staff_016,7,3.3
+ORD-00301,2024-06-17,Quezon City,Delivery,Main Course,Pasta Carbonara,2,404.84,0,809.68,Credit Card,Staff_020,44,2.4
+ORD-00302,2025-01-23,Mandaluyong,Delivery,Beverage,Fresh Juice,6,122.71,15,625.82,Credit Card,Staff_013,46,2.2
+ORD-00303,2024-01-03,Makati,Delivery,Main Course,Pork Ribs,2,636.25,0,1272.5,GCash,Staff_010,8,3.2
+ORD-00304,2025-02-03,Quezon City,Dine-in,Dessert,Leche Flan,3,179.32,0,537.96,Credit Card,Staff_016,52,2.0
+ORD-00305,2024-09-28,Mandaluyong,Takeout,Appetizer,Caesar Salad,2,192.36,0,384.72,Credit Card,Staff_026,55,3.2
+ORD-00306,2025-04-10,Pasig,Dine-in,Side Dish,Steamed Rice,2,107.27,0,214.54,Credit Card,Staff_025,20,3.1
+ORD-00307,2024-10-19,Alabang,Takeout,Main Course,Beef Steak,2,344.26,0,688.52,Maya,Staff_010,49,1.9
+ORD-00308,2025-03-09,Quezon City,Delivery,Side Dish,Mashed Potato,2,79.89,10,143.8,Credit Card,Staff_025,57,3.6
+ORD-00309,2025-12-14,Makati,Takeout,Side Dish,French Fries,5,89.48,20,357.92,Cash,Staff_022,40,3.9
+ORD-00310,2025-07-23,Makati,Takeout,Side Dish,Steamed Rice,3,135.39,0,406.17,Debit Card,Staff_023,5,2.5
+ORD-00311,2025-11-08,Alabang,Delivery,Dessert,Cheesecake,2,94.51,0,189.02,GCash,Staff_002,14,4.0
+ORD-00312,2025-05-13,Mandaluyong,Delivery,Main Course,Beef Steak,1,478.49,5,454.57,Debit Card,Staff_017,59,2.6
+ORD-00313,2024-06-07,Alabang,Dine-in,Beverage,Coffee,1,122.02,5,115.92,GCash,Staff_027,11,4.4
+ORD-00314,2024-07-13,Mandaluyong,Takeout,Dessert,Ice Cream,1,164.29,20,131.43,Cash,Staff_002,23,3.6
+ORD-00315,2024-10-30,Alabang,Dine-in,Beverage,Milkshake,6,177.93,5,1014.2,Credit Card,Staff_007,29,1.9
+ORD-00316,2024-08-10,Alabang,Delivery,Main Course,Pork Ribs,6,308.98,10,1668.49,Cash,Staff_003,15,1.8
+ORD-00317,2024-02-29,Makati,Dine-in,Dessert,Leche Flan,4,213.4,20,682.88,Credit Card,Staff_010,41,2.2
+ORD-00318,2025-08-16,Alabang,Takeout,Side Dish,French Fries,5,94.9,0,474.5,Debit Card,Staff_029,30,2.7
+ORD-00319,2025-07-09,BGC,Dine-in,Dessert,Tiramisu,1,213.38,10,192.04,GCash,Staff_019,59,2.1
+ORD-00320,2024-03-03,Mandaluyong,Takeout,Dessert,Cheesecake,5,111.73,5,530.72,Cash,Staff_024,9,4.2
+ORD-00321,2024-11-17,BGC,Takeout,Main Course,Pork Ribs,1,334.76,0,334.76,Credit Card,Staff_029,19,1.2
+ORD-00322,2024-02-28,Mandaluyong,Takeout,Side Dish,Coleslaw,4,69.27,0,277.08,Credit Card,Staff_019,29,1.2
+ORD-00323,2024-02-21,Alabang,Delivery,Side Dish,Coleslaw,3,54.27,10,146.53,Credit Card,Staff_018,60,2.2
+ORD-00324,2025-08-21,Pasig,Dine-in,Appetizer,Garlic Bread,5,89.4,15,379.95,Debit Card,Staff_006,34,2.6
+ORD-00325,2025-05-03,BGC,Delivery,Appetizer,Chicken Wings,3,161.98,5,461.64,Debit Card,Staff_021,47,4.5
+ORD-00326,2025-05-29,BGC,Takeout,Beverage,Coffee,4,84.23,5,320.07,Maya,Staff_011,10,3.9
+ORD-00327,2025-06-27,Alabang,Takeout,Appetizer,Soup of the Day,5,178.71,5,848.87,Maya,Staff_024,27,3.3
+ORD-00328,2024-06-10,Alabang,Dine-in,Main Course,Grilled Chicken,3,309.15,5,881.08,Cash,Staff_002,34,4.3
+ORD-00329,2024-02-28,BGC,Delivery,Dessert,Tiramisu,4,167.36,0,669.44,Debit Card,Staff_018,34,1.4
+ORD-00330,2025-06-04,Quezon City,Dine-in,Side Dish,Coleslaw,2,81.97,10,147.55,Cash,Staff_001,46,2.3
+ORD-00331,2024-03-23,Alabang,Dine-in,Dessert,Ice Cream,5,184.52,10,830.34,GCash,Staff_002,39,4.0
+ORD-00332,2024-07-09,Quezon City,Delivery,Main Course,Pork Ribs,3,572.94,0,1718.82,Cash,Staff_010,57,1.4
+ORD-00333,2024-03-11,Alabang,Dine-in,Dessert,Leche Flan,4,101.31,0,405.24,Credit Card,Staff_013,34,2.8
+ORD-00334,2025-09-01,Makati,Dine-in,Side Dish,French Fries,2,105.64,10,190.15,Maya,Staff_007,11,1.2
+ORD-00335,2024-03-10,Pasig,Takeout,Appetizer,Caesar Salad,5,146.25,0,731.25,Cash,Staff_012,10,1.5
+ORD-00336,2025-11-22,Mandaluyong,Delivery,Beverage,Milkshake,2,162.79,10,293.02,Maya,Staff_018,16,2.0
+ORD-00337,2024-08-28,Alabang,Dine-in,Side Dish,Steamed Rice,1,101.97,15,86.67,Cash,Staff_002,51,4.7
+ORD-00338,2025-02-17,BGC,Dine-in,Side Dish,Steamed Rice,5,141.72,10,637.74,Maya,Staff_027,11,2.5
+ORD-00339,2024-05-02,Makati,Dine-in,Side Dish,Mashed Potato,4,51.24,20,163.97,Credit Card,Staff_027,30,
+ORD-00340,2025-08-06,Makati,Takeout,Side Dish,Coleslaw,4,120.04,20,384.13,Cash,Staff_022,54,3.6
+ORD-00341,2024-09-09,Makati,Delivery,Main Course,Salmon Fillet,5,485.03,0,2425.15,Debit Card,Staff_028,32,4.2
+ORD-00342,2025-08-15,BGC,Takeout,Side Dish,Mixed Veggies,1,128.17,0,128.17,Debit Card,Staff_014,17,2.5
+ORD-00343,2025-08-31,Mandaluyong,Delivery,Dessert,Cheesecake,5,104.63,0,523.15,Credit Card,Staff_024,30,3.7
+ORD-00344,2024-02-10,Makati,Delivery,Main Course,Pasta Carbonara,3,309.86,0,929.58,Debit Card,Staff_017,26,2.6
+ORD-00345,2025-09-26,Mandaluyong,Delivery,Appetizer,Garlic Bread,4,147.99,0,591.96,Maya,Staff_017,9,4.7
+ORD-00346,2024-03-24,Makati,Dine-in,Dessert,Ice Cream,6,165.75,15,845.32,GCash,Staff_028,25,
+ORD-00347,2025-03-05,BGC,Dine-in,Dessert,Ice Cream,2,215.43,0,430.86,Debit Card,Staff_006,26,4.4
+ORD-00348,2025-11-04,BGC,Takeout,Dessert,Leche Flan,4,103.03,0,412.12,Cash,Staff_017,43,3.5
+ORD-00349,2025-08-20,Makati,Takeout,Dessert,Ice Cream,1,103.73,0,103.73,Debit Card,Staff_012,36,2.1
+ORD-00350,2025-08-01,Pasig,Takeout,Main Course,Pasta Carbonara,6,561.82,20,2696.74,Maya,Staff_022,18,4.8
+ORD-00351,2025-06-19,Makati,Takeout,Appetizer,Chicken Wings,5,174.29,0,871.45,Cash,Staff_023,49,4.7
+ORD-00352,2024-11-19,Mandaluyong,Delivery,Appetizer,Spring Rolls,4,184.1,15,625.94,Maya,Staff_002,52,4.5
+ORD-00353,2024-09-24,Pasig,Takeout,Side Dish,French Fries,3,138.01,10,372.63,Credit Card,Staff_030,35,3.8
+ORD-00354,2024-07-28,Pasig,Dine-in,Beverage,Milkshake,6,165.35,20,793.68,Debit Card,Staff_007,12,3.4
+ORD-00355,2025-11-16,Makati,Dine-in,Main Course,Pork Ribs,1,355.65,10,320.08,Debit Card,Staff_004,22,1.1
+ORD-00356,2024-11-17,Makati,Takeout,Appetizer,Garlic Bread,1,158.57,0,158.57,Maya,Staff_015,34,1.7
+ORD-00357,2024-09-01,Quezon City,Delivery,Main Course,Pasta Carbonara,6,478.81,0,2872.86,Cash,Staff_006,7,1.5
+ORD-00358,2024-09-28,Pasig,Delivery,Main Course,Pasta Carbonara,2,439.22,0,878.44,GCash,Staff_029,39,2.2
+ORD-00359,2025-02-09,Pasig,Delivery,Side Dish,French Fries,4,67.22,0,268.88,Maya,Staff_008,14,2.0
+ORD-00360,2024-05-14,BGC,Takeout,Appetizer,Spring Rolls,5,128.36,0,641.8,Debit Card,Staff_023,35,3.7
+ORD-00361,2025-11-18,BGC,Dine-in,Beverage,Soda,1,134.19,5,127.48,GCash,Staff_011,14,4.5
+ORD-00362,2025-10-22,Mandaluyong,Takeout,Beverage,Fresh Juice,3,141.7,0,425.1,Maya,Staff_003,45,3.7
+ORD-00363,2024-11-03,Quezon City,Delivery,Beverage,Fresh Juice,3,108.21,0,324.63,Credit Card,Staff_023,18,1.8
+ORD-00364,2025-04-13,Mandaluyong,Dine-in,Dessert,Cheesecake,5,141.45,15,601.16,GCash,Staff_007,25,2.6
+ORD-00365,2024-11-19,Alabang,Delivery,Appetizer,Soup of the Day,3,185.47,0,556.41,Debit Card,Staff_016,41,4.5
+ORD-00366,2024-03-15,Pasig,Takeout,Dessert,Ice Cream,2,179.77,10,323.59,Maya,Staff_007,7,
+ORD-00367,2024-01-10,Alabang,Delivery,Dessert,Cheesecake,5,96.41,15,409.74,Debit Card,Staff_019,43,3.6
+ORD-00368,2025-04-14,Mandaluyong,Takeout,Dessert,Chocolate Cake,3,151.78,15,387.04,GCash,Staff_021,54,4.9
+ORD-00369,2025-09-28,Makati,Takeout,Side Dish,Mixed Veggies,2,76.86,15,130.66,GCash,Staff_020,29,4.4
+ORD-00370,2025-07-30,Pasig,Delivery,Side Dish,Mashed Potato,3,87.24,10,235.55,GCash,Staff_001,8,2.7
+ORD-00371,2024-04-12,BGC,Dine-in,Main Course,Grilled Chicken,4,385.15,10,1386.54,Debit Card,Staff_002,56,4.8
+ORD-00372,2024-03-16,Alabang,Takeout,Main Course,Grilled Chicken,5,567.46,20,2269.84,Credit Card,Staff_030,28,1.5
+ORD-00373,2025-07-04,Makati,Takeout,Appetizer,Caesar Salad,3,117.31,10,316.74,GCash,Staff_013,55,4.7
+ORD-00374,2024-08-06,BGC,Delivery,Appetizer,Soup of the Day,3,181.14,0,543.42,GCash,Staff_007,32,3.9
+ORD-00375,2025-06-02,BGC,Takeout,Side Dish,Steamed Rice,2,135.82,5,258.06,Debit Card,Staff_029,35,4.3
+ORD-00376,2024-09-28,Alabang,Delivery,Main Course,Beef Steak,4,523.94,15,1781.4,Debit Card,Staff_023,18,3.0
+ORD-00377,2024-05-15,Alabang,Delivery,Main Course,Grilled Chicken,4,639.0,10,2300.4,GCash,Staff_004,8,1.8
+ORD-00378,2024-12-23,BGC,Delivery,Dessert,Ice Cream,2,119.63,0,239.26,Maya,Staff_030,18,2.1
+ORD-00379,2024-03-11,BGC,Delivery,Beverage,Iced Tea,4,96.06,0,384.24,Cash,Staff_010,60,2.6
+ORD-00380,2024-09-07,Mandaluyong,Dine-in,Beverage,Fresh Juice,6,149.25,0,895.5,Credit Card,Staff_001,6,
+ORD-00381,2025-01-13,Alabang,Dine-in,Beverage,Milkshake,3,152.88,20,366.91,Maya,Staff_029,53,2.8
+ORD-00382,2024-10-18,Alabang,Takeout,Side Dish,French Fries,3,82.09,0,246.27,Cash,Staff_008,48,3.7
+ORD-00383,2024-06-10,Mandaluyong,Delivery,Beverage,Soda,4,147.46,0,589.84,GCash,Staff_022,32,
+ORD-00384,2025-03-24,BGC,Dine-in,Beverage,Iced Tea,3,132.6,0,397.8,Debit Card,Staff_027,22,2.3
+ORD-00385,2025-07-10,Pasig,Takeout,Dessert,Cheesecake,4,101.61,5,386.12,Maya,Staff_030,21,3.9
+ORD-00386,2025-12-21,Pasig,Dine-in,Appetizer,Chicken Wings,2,133.01,20,212.82,Maya,Staff_027,45,2.0
+ORD-00387,2024-11-05,Quezon City,Dine-in,Side Dish,French Fries,5,141.34,0,706.7,Credit Card,Staff_011,16,1.2
+ORD-00388,2025-09-18,Quezon City,Dine-in,Main Course,Pasta Carbonara,2,412.87,20,660.59,Credit Card,Staff_006,10,2.4
+ORD-00389,2025-10-31,Alabang,Delivery,Dessert,Chocolate Cake,5,152.98,5,726.65,Cash,Staff_013,14,
+ORD-00390,2025-06-25,Makati,Delivery,Beverage,Iced Tea,6,121.98,20,585.5,Maya,Staff_027,9,2.6
+ORD-00391,2024-01-09,Mandaluyong,Dine-in,Main Course,Salmon Fillet,2,399.56,10,719.21,GCash,Staff_008,22,4.6
+ORD-00392,2025-11-14,Pasig,Dine-in,Dessert,Cheesecake,1,97.31,0,97.31,Cash,Staff_012,30,2.0
+ORD-00393,2025-07-21,Quezon City,Dine-in,Side Dish,French Fries,6,129.15,0,774.9,Maya,Staff_030,10,4.5
+ORD-00394,2024-11-02,Alabang,Takeout,Beverage,Iced Tea,3,67.87,5,193.43,GCash,Staff_027,24,
+ORD-00395,2025-11-10,Quezon City,Dine-in,Side Dish,Mashed Potato,2,120.96,0,241.92,Debit Card,Staff_013,60,1.5
+ORD-00396,2024-04-16,Pasig,Dine-in,Dessert,Cheesecake,5,142.44,0,712.2,Credit Card,Staff_002,50,3.0
+ORD-00397,2024-05-17,Pasig,Takeout,Main Course,Pork Ribs,4,562.21,15,1911.51,Credit Card,Staff_005,33,4.7
+ORD-00398,2024-09-27,Alabang,Takeout,Appetizer,Chicken Wings,4,142.91,20,457.31,Cash,Staff_005,60,2.1
+ORD-00399,2024-04-28,Makati,Dine-in,Beverage,Soda,2,128.24,0,256.48,Credit Card,Staff_020,31,2.7
+ORD-00400,2024-04-19,Pasig,Delivery,Side Dish,Mashed Potato,2,67.37,0,134.74,Credit Card,Staff_008,38,5.0
+ORD-00401,2025-07-20,Pasig,Delivery,Main Course,Salmon Fillet,6,600.07,10,3240.38,GCash,Staff_020,18,4.7
+ORD-00402,2024-06-08,Pasig,Takeout,Main Course,Pasta Carbonara,2,330.29,5,627.55,Debit Card,Staff_022,47,
+ORD-00403,2024-10-05,BGC,Dine-in,Appetizer,Spring Rolls,4,86.92,10,312.91,GCash,Staff_009,21,
+ORD-00404,2024-10-15,Makati,Delivery,Dessert,Chocolate Cake,1,94.3,0,94.3,GCash,Staff_029,16,
+ORD-00405,2025-09-11,Quezon City,Delivery,Appetizer,Caesar Salad,2,86.07,15,146.32,Debit Card,Staff_030,58,2.9
+ORD-00406,2024-08-03,Pasig,Takeout,Appetizer,Chicken Wings,4,123.25,0,493.0,Maya,Staff_014,8,4.7
+ORD-00407,2024-12-17,Makati,Takeout,Dessert,Ice Cream,4,115.88,10,417.17,Cash,Staff_022,10,5.0
+ORD-00408,2024-07-27,Mandaluyong,Dine-in,Dessert,Ice Cream,2,137.89,0,275.78,GCash,Staff_019,32,1.4
+ORD-00409,2025-12-04,Pasig,Takeout,Dessert,Ice Cream,6,150.35,0,902.1,Debit Card,Staff_023,26,1.4
+ORD-00410,2025-10-11,Makati,Dine-in,Main Course,Salmon Fillet,5,408.78,10,1839.51,Credit Card,Staff_028,53,1.7
+ORD-00411,2024-09-27,Mandaluyong,Takeout,Main Course,Salmon Fillet,5,619.23,15,2631.73,Debit Card,Staff_029,24,3.7
+ORD-00412,2025-06-01,Quezon City,Takeout,Beverage,Soda,6,141.74,15,722.87,Credit Card,Staff_021,15,4.9
+ORD-00413,2025-05-15,Makati,Delivery,Beverage,Soda,3,89.03,10,240.38,GCash,Staff_010,17,1.3
+ORD-00414,2024-09-14,Alabang,Delivery,Appetizer,Garlic Bread,4,138.65,0,554.6,Credit Card,Staff_007,27,4.5
+ORD-00415,2024-02-22,Alabang,Takeout,Appetizer,Soup of the Day,3,133.53,5,380.56,Credit Card,Staff_029,31,4.9
+ORD-00416,2024-04-04,Alabang,Delivery,Beverage,Iced Tea,3,175.26,15,446.91,Maya,Staff_021,35,3.4
+ORD-00417,2025-10-11,Mandaluyong,Takeout,Side Dish,Coleslaw,5,97.46,15,414.2,Credit Card,Staff_024,35,1.6
+ORD-00418,2025-03-09,Pasig,Delivery,Appetizer,Soup of the Day,5,146.16,10,657.72,Credit Card,Staff_030,39,3.8
+ORD-00419,2024-10-10,Makati,Takeout,Side Dish,French Fries,1,84.42,20,67.54,Debit Card,Staff_009,49,4.8
+ORD-00420,2024-02-15,Quezon City,Delivery,Side Dish,Mixed Veggies,4,133.77,15,454.82,Credit Card,Staff_014,55,1.2
+ORD-00421,2024-01-04,BGC,Delivery,Dessert,Ice Cream,1,123.63,0,123.63,GCash,Staff_023,15,3.9
+ORD-00422,2024-12-07,Pasig,Dine-in,Main Course,Beef Steak,6,582.35,5,3319.39,Debit Card,Staff_001,49,1.2
+ORD-00423,2024-05-13,Alabang,Dine-in,Beverage,Soda,2,70.85,10,127.53,Maya,Staff_014,32,1.2
+ORD-00424,2025-10-14,Pasig,Takeout,Main Course,Grilled Chicken,1,260.98,20,208.78,Debit Card,Staff_027,27,3.4
+ORD-00425,2024-09-25,Quezon City,Delivery,Beverage,Iced Tea,2,65.96,0,131.92,Maya,Staff_014,49,1.7
+ORD-00426,2024-06-14,Makati,Delivery,Main Course,Grilled Chicken,3,591.53,0,1774.59,GCash,Staff_013,41,
+ORD-00427,2025-03-28,BGC,Dine-in,Beverage,Coffee,4,153.58,10,552.89,Credit Card,Staff_009,29,4.1
+ORD-00428,2025-07-18,Quezon City,Delivery,Main Course,Pasta Carbonara,6,335.73,10,1812.94,GCash,Staff_027,57,4.8
+ORD-00429,2025-12-23,Mandaluyong,Delivery,Dessert,Tiramisu,1,118.78,10,106.9,Maya,Staff_029,5,3.0
+ORD-00430,2025-03-13,Mandaluyong,Takeout,Side Dish,Mixed Veggies,4,72.51,0,290.04,GCash,Staff_007,40,4.7
+ORD-00431,2025-07-28,BGC,Delivery,Beverage,Coffee,6,84.81,0,508.86,GCash,Staff_027,55,1.4
+ORD-00432,2024-01-10,Quezon City,Delivery,Side Dish,Mashed Potato,3,115.16,10,310.93,Credit Card,Staff_025,43,3.0
+ORD-00433,2024-04-24,Alabang,Takeout,Beverage,Iced Tea,3,121.59,10,328.29,GCash,Staff_016,17,3.3
+ORD-00434,2024-03-18,Mandaluyong,Takeout,Beverage,Fresh Juice,3,163.76,5,466.72,GCash,Staff_009,9,
+ORD-00435,2025-12-08,Pasig,Takeout,Dessert,Chocolate Cake,3,215.73,10,582.47,GCash,Staff_020,51,3.5
+ORD-00436,2024-06-01,Mandaluyong,Dine-in,Main Course,Pasta Carbonara,5,522.88,15,2222.24,GCash,Staff_001,47,1.4
+ORD-00437,2025-07-12,Makati,Takeout,Beverage,Coffee,5,116.89,15,496.78,Maya,Staff_021,42,3.7
+ORD-00438,2024-02-06,BGC,Delivery,Main Course,Pork Ribs,3,302.93,5,863.35,GCash,Staff_023,44,3.1
+ORD-00439,2025-01-13,Alabang,Delivery,Dessert,Cheesecake,3,112.52,5,320.68,Maya,Staff_013,14,2.7
+ORD-00440,2025-08-19,BGC,Dine-in,Appetizer,Caesar Salad,1,176.1,20,140.88,Debit Card,Staff_002,25,4.9
+ORD-00441,2025-07-19,Quezon City,Dine-in,Side Dish,Mixed Veggies,4,72.38,0,289.52,Maya,Staff_023,47,3.1
+ORD-00442,2024-05-31,Alabang,Delivery,Beverage,Iced Tea,1,133.0,10,119.7,Maya,Staff_025,57,3.2
+ORD-00443,2025-03-16,Alabang,Delivery,Dessert,Ice Cream,3,212.59,0,637.77,Cash,Staff_015,51,3.0
+ORD-00444,2024-05-10,Mandaluyong,Takeout,Main Course,Beef Steak,6,535.1,15,2729.01,Maya,Staff_005,52,
+ORD-00445,2024-02-12,Quezon City,Dine-in,Beverage,Milkshake,5,145.12,0,725.6,Cash,Staff_022,57,3.3
+ORD-00446,2024-11-11,Pasig,Takeout,Main Course,Pasta Carbonara,2,360.15,0,720.3,Maya,Staff_023,52,3.6
+ORD-00447,2025-01-08,Alabang,Takeout,Appetizer,Garlic Bread,5,187.46,0,937.3,GCash,Staff_008,51,4.4
+ORD-00448,2024-02-10,BGC,Dine-in,Beverage,Iced Tea,5,162.19,0,810.95,Credit Card,Staff_003,25,
+ORD-00449,2025-01-01,Quezon City,Dine-in,Side Dish,Mashed Potato,6,95.9,0,575.4,Maya,Staff_021,5,3.9
+ORD-00450,2024-08-03,Alabang,Takeout,Beverage,Soda,6,86.19,5,491.28,GCash,Staff_004,14,2.1
+ORD-00451,2025-11-29,Quezon City,Dine-in,Side Dish,Mixed Veggies,5,80.21,15,340.89,Cash,Staff_004,34,1.3
+ORD-00452,2024-09-12,Pasig,Dine-in,Main Course,Salmon Fillet,2,458.26,20,733.22,Credit Card,Staff_006,14,1.4
+ORD-00453,2025-11-13,Makati,Takeout,Beverage,Iced Tea,3,134.83,0,404.49,Credit Card,Staff_029,36,
+ORD-00454,2024-04-15,Alabang,Delivery,Dessert,Ice Cream,3,165.98,15,423.25,GCash,Staff_026,60,
+ORD-00455,2024-12-28,Pasig,Dine-in,Dessert,Leche Flan,3,90.96,20,218.3,GCash,Staff_016,25,2.6
+ORD-00456,2025-07-27,Pasig,Dine-in,Appetizer,Caesar Salad,6,199.93,0,1199.58,GCash,Staff_003,12,4.3
+ORD-00457,2025-02-20,Pasig,Delivery,Dessert,Ice Cream,5,215.64,20,862.56,Cash,Staff_006,55,4.9
+ORD-00458,2025-09-27,Mandaluyong,Dine-in,Appetizer,Chicken Wings,4,180.73,10,650.63,GCash,Staff_018,48,1.4
+ORD-00459,2024-06-07,Alabang,Delivery,Main Course,Beef Steak,6,474.58,5,2705.11,Maya,Staff_011,31,
+ORD-00460,2024-08-30,BGC,Takeout,Side Dish,French Fries,4,109.38,5,415.64,Maya,Staff_006,21,3.8
+ORD-00461,2024-06-15,Mandaluyong,Takeout,Main Course,Grilled Chicken,1,363.07,0,363.07,GCash,Staff_024,38,1.8
+ORD-00462,2024-06-30,Alabang,Dine-in,Side Dish,Coleslaw,4,118.44,0,473.76,Debit Card,Staff_009,51,2.7
+ORD-00463,2025-02-26,Mandaluyong,Dine-in,Side Dish,Steamed Rice,5,98.17,0,490.85,Debit Card,Staff_022,5,
+ORD-00464,2024-01-26,Alabang,Delivery,Appetizer,Chicken Wings,3,120.35,10,324.94,Credit Card,Staff_023,33,2.7
+ORD-00465,2024-07-02,Mandaluyong,Takeout,Dessert,Ice Cream,4,125.94,20,403.01,Credit Card,Staff_030,58,1.6
+ORD-00466,2024-12-06,Quezon City,Delivery,Dessert,Cheesecake,6,132.27,15,674.58,Debit Card,Staff_023,59,2.9
+ORD-00467,2025-02-25,BGC,Dine-in,Appetizer,Soup of the Day,2,113.23,0,226.46,Debit Card,Staff_013,13,1.8
+ORD-00468,2025-11-16,Alabang,Dine-in,Appetizer,Chicken Wings,2,158.73,0,317.46,Maya,Staff_010,45,
+ORD-00469,2024-09-11,Quezon City,Takeout,Main Course,Pork Ribs,6,630.88,15,3217.49,GCash,Staff_018,33,4.4
+ORD-00470,2024-09-30,Mandaluyong,Delivery,Appetizer,Soup of the Day,3,158.18,0,474.54,Cash,Staff_010,45,4.4
+ORD-00471,2024-06-12,Mandaluyong,Delivery,Dessert,Ice Cream,4,114.49,15,389.27,Cash,Staff_010,42,
+ORD-00472,2025-12-19,Quezon City,Dine-in,Appetizer,Caesar Salad,6,142.08,0,852.48,Credit Card,Staff_028,11,3.4
+ORD-00473,2024-04-20,Mandaluyong,Takeout,Appetizer,Chicken Wings,5,108.84,0,544.2,Credit Card,Staff_019,7,1.2
+ORD-00474,2025-01-26,Mandaluyong,Delivery,Side Dish,Coleslaw,5,55.68,20,222.72,GCash,Staff_009,18,2.3
+ORD-00475,2024-02-09,Pasig,Dine-in,Appetizer,Caesar Salad,4,182.88,0,731.52,Maya,Staff_004,52,3.6
+ORD-00476,2025-04-26,Makati,Dine-in,Main Course,Grilled Chicken,1,574.01,0,574.01,Debit Card,Staff_025,17,3.5
+ORD-00477,2024-08-15,Makati,Takeout,Appetizer,Soup of the Day,1,128.49,0,128.49,Maya,Staff_004,31,2.7
+ORD-00478,2024-07-23,Makati,Takeout,Beverage,Fresh Juice,2,98.35,10,177.03,Cash,Staff_013,49,1.8
+ORD-00479,2025-04-16,Alabang,Takeout,Beverage,Iced Tea,3,76.79,10,207.33,Maya,Staff_027,39,3.0
+ORD-00480,2024-12-24,BGC,Delivery,Side Dish,Coleslaw,2,52.55,0,105.1,Maya,Staff_029,54,4.4
+ORD-00481,2024-11-08,BGC,Delivery,Side Dish,Mixed Veggies,3,99.74,20,239.38,Credit Card,Staff_029,15,2.2
+ORD-00482,2024-08-21,Makati,Takeout,Beverage,Milkshake,3,95.47,0,286.41,GCash,Staff_007,43,4.3
+ORD-00483,2024-08-16,Alabang,Takeout,Side Dish,Mixed Veggies,6,140.69,0,844.14,Debit Card,Staff_003,29,4.2
+ORD-00484,2024-01-25,Makati,Delivery,Side Dish,French Fries,3,90.46,15,230.67,Debit Card,Staff_018,18,2.1
+ORD-00485,2025-11-06,Pasig,Takeout,Dessert,Leche Flan,6,185.78,0,1114.68,Maya,Staff_028,27,1.5
+ORD-00486,2024-07-16,Alabang,Takeout,Dessert,Chocolate Cake,3,165.79,0,497.37,Cash,Staff_016,18,3.0
+ORD-00487,2025-02-12,Pasig,Delivery,Appetizer,Garlic Bread,5,199.37,5,947.01,Cash,Staff_007,17,3.0
+ORD-00488,2024-12-02,Quezon City,Delivery,Beverage,Coffee,6,157.92,15,805.39,Cash,Staff_005,48,1.2
+ORD-00489,2024-10-12,BGC,Delivery,Main Course,Pasta Carbonara,4,387.27,10,1394.17,GCash,Staff_017,41,2.0
+ORD-00490,2024-03-12,Alabang,Delivery,Beverage,Fresh Juice,3,145.6,10,393.12,GCash,Staff_002,5,4.4
+ORD-00491,2024-10-12,BGC,Dine-in,Beverage,Soda,4,142.36,0,569.44,Debit Card,Staff_016,28,2.4
+ORD-00492,2024-12-25,Makati,Dine-in,Dessert,Cheesecake,3,172.98,20,415.15,GCash,Staff_016,57,1.5
+ORD-00493,2025-10-18,BGC,Delivery,Dessert,Tiramisu,6,151.85,0,911.1,Maya,Staff_004,28,5.0
+ORD-00494,2025-06-05,Alabang,Dine-in,Side Dish,French Fries,5,144.07,0,720.35,GCash,Staff_004,6,4.1
+ORD-00495,2025-02-13,Pasig,Dine-in,Main Course,Beef Steak,5,393.4,0,1967.0,Cash,Staff_008,24,4.4
+ORD-00496,2025-11-26,Pasig,Delivery,Dessert,Cheesecake,4,129.03,20,412.9,Maya,Staff_002,24,4.7
+ORD-00497,2025-07-03,Makati,Dine-in,Side Dish,French Fries,4,67.0,0,268.0,Credit Card,Staff_027,37,4.9
+ORD-00498,2024-12-05,Makati,Takeout,Main Course,Grilled Chicken,2,513.05,15,872.18,Cash,Staff_013,57,4.1
+ORD-00499,2024-01-29,Mandaluyong,Dine-in,Dessert,Cheesecake,2,162.57,5,308.88,GCash,Staff_006,60,1.2
+ORD-00500,2024-04-28,Quezon City,Takeout,Beverage,Soda,1,95.25,5,90.49,Maya,Staff_003,12,1.5
+ORD-00501,2024-09-24,Makati,Delivery,Beverage,Fresh Juice,2,116.49,20,186.38,Credit Card,Staff_025,49,1.6
+ORD-00502,2024-07-01,Makati,Dine-in,Main Course,Grilled Chicken,6,546.37,0,3278.22,Credit Card,Staff_023,36,4.0
+ORD-00503,2025-08-17,Alabang,Dine-in,Main Course,Grilled Chicken,2,540.07,15,918.12,Debit Card,Staff_026,46,1.4
+ORD-00504,2024-09-28,Makati,Delivery,Dessert,Leche Flan,6,162.67,0,976.02,GCash,Staff_003,34,1.6
+ORD-00505,2024-02-09,Pasig,Delivery,Dessert,Ice Cream,3,208.64,5,594.62,Debit Card,Staff_008,31,2.7
+ORD-00506,2024-04-21,Quezon City,Delivery,Main Course,Pasta Carbonara,6,628.77,0,3772.62,Credit Card,Staff_014,31,4.2
+ORD-00507,2025-09-02,Mandaluyong,Takeout,Main Course,Beef Steak,6,609.84,15,3110.18,Debit Card,Staff_020,27,1.7
+ORD-00508,2025-03-20,Alabang,Takeout,Side Dish,French Fries,6,115.44,5,658.01,Cash,Staff_012,27,4.0
+ORD-00509,2024-12-19,Makati,Delivery,Side Dish,Coleslaw,1,72.23,20,57.78,Maya,Staff_015,58,2.0
+ORD-00510,2024-11-17,BGC,Delivery,Side Dish,Coleslaw,2,72.33,10,130.19,Credit Card,Staff_024,39,1.6
+ORD-00511,2025-03-22,Quezon City,Delivery,Beverage,Iced Tea,2,164.57,0,329.14,GCash,Staff_005,32,2.6
+ORD-00512,2025-09-12,Makati,Takeout,Beverage,Iced Tea,4,110.46,5,419.75,Debit Card,Staff_015,38,3.1
+ORD-00513,2025-06-07,Alabang,Delivery,Side Dish,Mashed Potato,1,138.68,20,110.94,Debit Card,Staff_020,53,2.8
+ORD-00514,2024-04-28,Pasig,Delivery,Side Dish,Coleslaw,1,87.17,20,69.74,GCash,Staff_025,26,3.1
+ORD-00515,2025-01-29,Pasig,Delivery,Main Course,Pasta Carbonara,1,484.23,5,460.02,Debit Card,Staff_002,12,
+ORD-00516,2025-08-13,BGC,Takeout,Beverage,Soda,4,115.65,15,393.21,Debit Card,Staff_022,16,4.1
+ORD-00517,2024-07-13,Alabang,Dine-in,Side Dish,Coleslaw,5,61.78,0,308.9,GCash,Staff_030,34,
+ORD-00518,2024-09-17,Mandaluyong,Dine-in,Appetizer,Caesar Salad,1,86.44,20,69.15,Cash,Staff_017,32,3.6
+ORD-00519,2024-02-15,Mandaluyong,Dine-in,Dessert,Ice Cream,1,172.47,10,155.22,Credit Card,Staff_025,28,4.9
+ORD-00520,2025-12-26,BGC,Dine-in,Side Dish,Mashed Potato,4,108.03,0,432.12,Cash,Staff_007,16,4.5
+ORD-00521,2025-03-22,BGC,Dine-in,Beverage,Fresh Juice,5,134.48,10,605.16,GCash,Staff_025,40,2.3
+ORD-00522,2024-01-02,Quezon City,Dine-in,Side Dish,French Fries,1,97.22,15,82.64,GCash,Staff_007,43,
+ORD-00523,2025-06-16,Pasig,Delivery,Appetizer,Soup of the Day,1,103.35,15,87.85,Maya,Staff_024,15,3.4
+ORD-00524,2025-07-05,Pasig,Dine-in,Main Course,Salmon Fillet,3,297.93,0,893.79,Credit Card,Staff_011,39,2.8
+ORD-00525,2025-12-04,Alabang,Dine-in,Beverage,Milkshake,5,141.68,10,637.56,Credit Card,Staff_002,32,3.5
+ORD-00526,2025-11-17,Quezon City,Dine-in,Main Course,Salmon Fillet,2,461.94,10,831.49,GCash,Staff_019,29,4.6
+ORD-00527,2024-07-20,BGC,Takeout,Dessert,Tiramisu,1,143.7,0,143.7,Maya,Staff_001,23,4.5
+ORD-00528,2025-01-07,BGC,Dine-in,Main Course,Grilled Chicken,6,598.34,0,3590.04,Credit Card,Staff_005,59,
+ORD-00529,2025-03-17,Alabang,Takeout,Side Dish,Mashed Potato,4,65.08,10,234.29,Maya,Staff_011,47,3.9
+ORD-00530,2024-03-12,BGC,Dine-in,Appetizer,Caesar Salad,3,199.08,15,507.65,GCash,Staff_028,49,3.2
+ORD-00531,2025-11-11,Pasig,Dine-in,Main Course,Pork Ribs,2,387.07,0,774.14,GCash,Staff_009,48,
+ORD-00532,2024-12-04,Mandaluyong,Dine-in,Appetizer,Chicken Wings,2,198.46,20,317.54,Credit Card,Staff_030,32,4.0
+ORD-00533,2025-09-30,BGC,Delivery,Beverage,Iced Tea,6,167.14,20,802.27,GCash,Staff_006,45,
+ORD-00534,2024-11-17,Makati,Takeout,Beverage,Milkshake,3,178.4,0,535.2,GCash,Staff_012,23,4.1
+ORD-00535,2025-11-10,Mandaluyong,Takeout,Side Dish,Mixed Veggies,4,64.32,0,257.28,Debit Card,Staff_015,49,1.4
+ORD-00536,2024-05-07,Makati,Delivery,Side Dish,Coleslaw,6,136.24,0,817.44,Cash,Staff_007,44,2.0
+ORD-00537,2024-11-03,Alabang,Takeout,Side Dish,French Fries,2,68.04,0,136.08,Credit Card,Staff_029,59,4.0
+ORD-00538,2025-06-03,Alabang,Takeout,Appetizer,Caesar Salad,2,89.7,20,143.52,Cash,Staff_021,11,3.3
+ORD-00539,2024-11-12,Makati,Takeout,Dessert,Leche Flan,5,133.24,0,666.2,Maya,Staff_002,10,4.9
+ORD-00540,2025-11-13,BGC,Delivery,Dessert,Tiramisu,2,218.26,0,436.52,Maya,Staff_013,56,2.1
+ORD-00541,2025-02-22,Makati,Dine-in,Dessert,Tiramisu,1,130.74,5,124.2,Maya,Staff_013,58,3.1
+ORD-00542,2024-11-30,BGC,Dine-in,Beverage,Iced Tea,1,66.96,15,56.92,Maya,Staff_005,11,3.1
+ORD-00543,2025-02-16,Makati,Delivery,Beverage,Milkshake,6,114.25,10,616.95,Cash,Staff_010,10,2.4
+ORD-00544,2025-12-14,Quezon City,Takeout,Dessert,Ice Cream,3,117.22,20,281.33,Debit Card,Staff_017,46,2.7
+ORD-00545,2024-10-29,Pasig,Takeout,Side Dish,Mixed Veggies,3,127.35,0,382.05,Cash,Staff_003,6,
+ORD-00546,2025-07-21,Mandaluyong,Takeout,Main Course,Salmon Fillet,4,480.51,10,1729.84,Debit Card,Staff_008,44,1.5
+ORD-00547,2024-05-10,Mandaluyong,Delivery,Dessert,Ice Cream,4,110.6,10,398.16,GCash,Staff_006,31,2.5
+ORD-00548,2024-07-15,Makati,Takeout,Main Course,Pasta Carbonara,5,564.08,5,2679.38,Cash,Staff_021,11,3.1
+ORD-00549,2025-03-06,Quezon City,Takeout,Dessert,Ice Cream,3,191.37,0,574.11,Debit Card,Staff_007,36,3.3
+ORD-00550,2025-11-11,BGC,Takeout,Main Course,Beef Steak,5,301.76,10,1357.92,Maya,Staff_011,52,3.8
+ORD-00551,2025-01-23,Alabang,Delivery,Side Dish,Coleslaw,4,93.37,0,373.48,Cash,Staff_022,53,2.7
+ORD-00552,2025-11-24,Alabang,Takeout,Beverage,Soda,2,111.53,20,178.45,Debit Card,Staff_024,44,1.5
+ORD-00553,2024-06-27,Alabang,Delivery,Dessert,Leche Flan,6,145.77,20,699.7,GCash,Staff_015,39,3.8
+ORD-00554,2025-09-22,Alabang,Dine-in,Dessert,Tiramisu,5,152.06,20,608.24,Debit Card,Staff_001,11,2.8
+ORD-00555,2025-08-05,Mandaluyong,Delivery,Side Dish,Steamed Rice,2,50.47,0,100.94,Maya,Staff_028,45,4.8
+ORD-00556,2024-11-04,Pasig,Dine-in,Appetizer,Caesar Salad,5,144.05,15,612.21,GCash,Staff_015,33,1.5
+ORD-00557,2025-02-19,BGC,Dine-in,Dessert,Ice Cream,5,184.99,20,739.96,Debit Card,Staff_003,37,2.5
+ORD-00558,2025-07-15,BGC,Delivery,Main Course,Pasta Carbonara,4,630.03,0,2520.12,GCash,Staff_027,42,
+ORD-00559,2024-01-01,Mandaluyong,Takeout,Side Dish,Coleslaw,6,139.2,15,709.92,Cash,Staff_008,56,2.2
+ORD-00560,2024-11-07,Pasig,Delivery,Appetizer,Soup of the Day,6,170.82,0,1024.92,Cash,Staff_020,7,2.9
+ORD-00561,2024-10-20,Mandaluyong,Dine-in,Dessert,Leche Flan,6,159.03,0,954.18,Debit Card,Staff_017,47,3.4
+ORD-00562,2024-08-03,Quezon City,Takeout,Dessert,Tiramisu,5,92.33,5,438.57,Cash,Staff_010,23,2.2
+ORD-00563,2025-03-16,Quezon City,Delivery,Beverage,Iced Tea,4,60.49,0,241.96,Debit Card,Staff_018,59,4.3
+ORD-00564,2025-08-16,Mandaluyong,Takeout,Appetizer,Garlic Bread,5,168.03,5,798.14,Cash,Staff_006,31,
+ORD-00565,2025-09-13,Mandaluyong,Takeout,Side Dish,Coleslaw,6,72.63,0,435.78,Debit Card,Staff_005,18,
+ORD-00566,2025-11-01,BGC,Delivery,Main Course,Beef Steak,6,600.79,0,3604.74,Credit Card,Staff_018,19,3.3
+ORD-00567,2024-11-25,Makati,Takeout,Dessert,Tiramisu,5,130.57,5,620.21,Debit Card,Staff_011,54,4.1
+ORD-00568,2025-04-21,Pasig,Delivery,Side Dish,Mixed Veggies,3,60.27,20,144.65,Cash,Staff_002,34,4.3
+ORD-00569,2025-03-28,Pasig,Dine-in,Beverage,Milkshake,3,120.4,0,361.2,Debit Card,Staff_004,40,3.0
+ORD-00570,2025-03-28,Alabang,Delivery,Dessert,Ice Cream,4,129.79,0,519.16,Maya,Staff_022,29,3.7
+ORD-00571,2025-11-22,Pasig,Takeout,Appetizer,Soup of the Day,5,87.83,10,395.24,Debit Card,Staff_003,12,2.3
+ORD-00572,2024-08-06,Makati,Delivery,Side Dish,Mashed Potato,2,54.57,0,109.14,Credit Card,Staff_014,17,4.6
+ORD-00573,2025-06-07,Mandaluyong,Takeout,Main Course,Beef Steak,1,629.39,0,629.39,Cash,Staff_017,59,4.8
+ORD-00574,2025-04-29,Makati,Dine-in,Beverage,Soda,4,114.71,0,458.84,Maya,Staff_018,35,3.6
+ORD-00575,2024-06-22,BGC,Dine-in,Side Dish,Mashed Potato,3,102.03,0,306.09,GCash,Staff_001,12,3.3
+ORD-00576,2025-11-05,Mandaluyong,Takeout,Dessert,Tiramisu,3,158.14,20,379.54,Maya,Staff_020,27,1.5
+ORD-00577,2024-03-27,Quezon City,Takeout,Main Course,Pork Ribs,4,423.47,0,1693.88,Maya,Staff_024,55,3.5
+ORD-00578,2024-10-17,Makati,Delivery,Dessert,Cheesecake,3,179.28,20,430.27,Credit Card,Staff_006,34,3.1
+ORD-00579,2025-06-11,Makati,Takeout,Dessert,Tiramisu,2,107.39,0,214.78,GCash,Staff_024,31,1.1
+ORD-00580,2025-11-10,Pasig,Delivery,Appetizer,Garlic Bread,3,199.54,0,598.62,Cash,Staff_030,57,2.1
+ORD-00581,2025-10-10,BGC,Takeout,Appetizer,Soup of the Day,1,138.82,5,131.88,Credit Card,Staff_011,46,3.8
+ORD-00582,2025-09-26,Makati,Dine-in,Dessert,Leche Flan,1,187.52,10,168.77,Debit Card,Staff_012,50,
+ORD-00583,2024-12-09,Mandaluyong,Delivery,Beverage,Coffee,5,79.79,0,398.95,GCash,Staff_002,55,1.2
+ORD-00584,2024-04-05,Mandaluyong,Delivery,Appetizer,Chicken Wings,2,188.83,20,302.13,Maya,Staff_005,52,1.7
+ORD-00585,2024-08-28,Quezon City,Dine-in,Appetizer,Spring Rolls,3,177.44,5,505.7,Debit Card,Staff_029,30,2.3
+ORD-00586,2025-11-19,Makati,Takeout,Appetizer,Garlic Bread,3,82.29,10,222.18,Maya,Staff_004,5,
+ORD-00587,2024-11-13,BGC,Takeout,Appetizer,Garlic Bread,4,106.92,0,427.68,Cash,Staff_022,28,2.1
+ORD-00588,2024-08-18,Quezon City,Dine-in,Main Course,Salmon Fillet,5,643.95,0,3219.75,Maya,Staff_008,55,1.4
+ORD-00589,2024-07-22,Quezon City,Delivery,Dessert,Ice Cream,1,117.45,0,117.45,Debit Card,Staff_001,19,3.7
+ORD-00590,2024-05-30,Pasig,Dine-in,Main Course,Pasta Carbonara,6,258.77,5,1474.99,GCash,Staff_013,37,2.3
+ORD-00591,2024-01-26,Alabang,Dine-in,Side Dish,Coleslaw,4,100.46,15,341.56,Cash,Staff_001,23,2.2
+ORD-00592,2024-02-17,Quezon City,Takeout,Side Dish,Steamed Rice,4,62.32,20,199.42,Debit Card,Staff_019,22,2.7
+ORD-00593,2024-09-07,Makati,Takeout,Side Dish,French Fries,3,121.11,10,327.0,Maya,Staff_002,47,4.8
+ORD-00594,2025-05-01,BGC,Delivery,Main Course,Pork Ribs,1,566.85,0,566.85,Cash,Staff_027,21,
+ORD-00595,2025-09-17,Quezon City,Dine-in,Dessert,Leche Flan,4,138.78,20,444.1,Cash,Staff_013,24,3.3
+ORD-00596,2024-03-15,Makati,Dine-in,Side Dish,French Fries,3,114.03,0,342.09,Credit Card,Staff_025,58,3.0
+ORD-00597,2025-04-11,Mandaluyong,Delivery,Appetizer,Chicken Wings,5,172.55,0,862.75,GCash,Staff_019,55,2.3
+ORD-00598,2025-02-28,Mandaluyong,Takeout,Side Dish,Steamed Rice,2,112.31,20,179.7,Maya,Staff_004,31,
+ORD-00599,2025-10-06,BGC,Takeout,Beverage,Soda,1,131.27,20,105.02,Credit Card,Staff_028,48,1.9
+ORD-00600,2025-08-12,Mandaluyong,Dine-in,Appetizer,Soup of the Day,5,85.76,0,428.8,GCash,Staff_008,20,4.9
+ORD-00601,2024-07-18,Mandaluyong,Takeout,Appetizer,Garlic Bread,3,92.97,20,223.13,Credit Card,Staff_025,5,3.2
+ORD-00602,2025-12-14,Mandaluyong,Takeout,Appetizer,Soup of the Day,2,180.33,10,324.59,Debit Card,Staff_021,31,2.6
+ORD-00603,2025-01-28,Quezon City,Delivery,Side Dish,Coleslaw,4,54.82,15,186.39,GCash,Staff_002,7,3.0
+ORD-00604,2025-05-21,Pasig,Dine-in,Appetizer,Caesar Salad,5,93.89,0,469.45,Debit Card,Staff_019,5,4.9
+ORD-00605,2025-02-13,Mandaluyong,Delivery,Beverage,Milkshake,4,113.32,0,453.28,Maya,Staff_018,6,2.7
+ORD-00606,2024-09-06,Makati,Takeout,Main Course,Beef Steak,4,299.44,15,1018.1,Credit Card,Staff_003,14,
+ORD-00607,2024-05-31,Mandaluyong,Dine-in,Beverage,Milkshake,2,90.33,0,180.66,Debit Card,Staff_001,55,3.5
+ORD-00608,2025-11-02,Alabang,Delivery,Dessert,Cheesecake,2,181.24,5,344.36,GCash,Staff_021,28,
+ORD-00609,2025-12-05,Makati,Takeout,Appetizer,Spring Rolls,6,104.66,5,596.56,Debit Card,Staff_027,58,2.0
+ORD-00610,2024-01-06,Mandaluyong,Delivery,Beverage,Milkshake,6,142.29,15,725.68,Credit Card,Staff_030,57,4.4
+ORD-00611,2024-04-19,Pasig,Takeout,Side Dish,Mashed Potato,6,50.93,20,244.46,Credit Card,Staff_016,38,3.0
+ORD-00612,2025-03-11,Quezon City,Takeout,Dessert,Tiramisu,4,144.71,10,520.96,Credit Card,Staff_030,57,3.1
+ORD-00613,2024-08-12,Alabang,Dine-in,Beverage,Fresh Juice,4,72.12,0,288.48,Credit Card,Staff_019,52,2.6
+ORD-00614,2024-06-29,Makati,Delivery,Appetizer,Soup of the Day,2,142.44,0,284.88,GCash,Staff_021,43,3.9
+ORD-00615,2025-12-13,Makati,Delivery,Side Dish,Coleslaw,3,112.28,0,336.84,Credit Card,Staff_013,25,1.8
+ORD-00616,2025-06-14,Quezon City,Takeout,Appetizer,Caesar Salad,1,164.09,0,164.09,Cash,Staff_010,26,4.8
+ORD-00617,2025-04-20,Pasig,Takeout,Dessert,Tiramisu,4,144.45,15,491.13,Cash,Staff_022,15,3.8
+ORD-00618,2024-02-21,Quezon City,Delivery,Beverage,Coffee,6,167.83,20,805.58,Debit Card,Staff_020,41,4.9
+ORD-00619,2025-07-24,BGC,Dine-in,Appetizer,Spring Rolls,2,141.39,10,254.5,Debit Card,Staff_013,32,4.8
+ORD-00620,2024-09-12,Quezon City,Delivery,Dessert,Leche Flan,5,170.3,20,681.2,Cash,Staff_015,20,
+ORD-00621,2024-05-04,Makati,Dine-in,Side Dish,Steamed Rice,5,78.27,0,391.35,Credit Card,Staff_030,40,1.0
+ORD-00622,2025-04-12,BGC,Delivery,Beverage,Soda,6,154.17,0,925.02,Debit Card,Staff_024,30,
+ORD-00623,2024-05-16,BGC,Takeout,Beverage,Fresh Juice,6,119.73,5,682.46,GCash,Staff_008,17,2.7
+ORD-00624,2025-04-20,Mandaluyong,Delivery,Dessert,Tiramisu,3,169.17,0,507.51,Cash,Staff_022,44,3.2
+ORD-00625,2025-11-14,Alabang,Delivery,Beverage,Coffee,3,153.36,0,460.08,GCash,Staff_016,46,4.6
+ORD-00626,2025-06-27,Quezon City,Takeout,Side Dish,Mashed Potato,6,133.15,10,719.01,GCash,Staff_020,30,2.4
+ORD-00627,2025-07-26,Alabang,Takeout,Side Dish,French Fries,6,147.31,20,707.09,Credit Card,Staff_009,58,2.4
+ORD-00628,2025-09-01,Makati,Dine-in,Beverage,Milkshake,5,102.95,15,437.54,Credit Card,Staff_012,8,4.2
+ORD-00629,2024-11-20,BGC,Takeout,Appetizer,Soup of the Day,3,129.17,15,329.38,Credit Card,Staff_021,56,2.5
+ORD-00630,2025-03-29,Pasig,Delivery,Appetizer,Chicken Wings,4,99.24,0,396.96,GCash,Staff_015,41,1.9
+ORD-00631,2025-09-19,Makati,Delivery,Side Dish,French Fries,2,104.81,0,209.62,Credit Card,Staff_016,32,3.7
+ORD-00632,2025-05-31,Mandaluyong,Delivery,Appetizer,Chicken Wings,1,189.24,10,170.32,Maya,Staff_030,13,4.3
+ORD-00633,2025-03-12,Mandaluyong,Dine-in,Dessert,Cheesecake,2,179.47,20,287.15,GCash,Staff_029,45,1.9
+ORD-00634,2025-07-15,Alabang,Dine-in,Main Course,Pasta Carbonara,2,442.27,0,884.54,Credit Card,Staff_005,29,1.1
+ORD-00635,2025-04-01,Makati,Takeout,Beverage,Milkshake,3,88.14,15,224.76,Credit Card,Staff_015,51,3.8
+ORD-00636,2024-06-11,Quezon City,Dine-in,Dessert,Chocolate Cake,1,91.66,0,91.66,GCash,Staff_018,16,
+ORD-00637,2025-05-01,Makati,Delivery,Side Dish,Coleslaw,6,58.9,0,353.4,Cash,Staff_029,30,2.1
+ORD-00638,2025-04-05,Pasig,Delivery,Main Course,Salmon Fillet,4,294.17,0,1176.68,Credit Card,Staff_012,25,1.8
+ORD-00639,2024-09-22,Mandaluyong,Dine-in,Side Dish,Mixed Veggies,5,107.42,0,537.1,Maya,Staff_008,38,
+ORD-00640,2024-09-10,Alabang,Delivery,Main Course,Grilled Chicken,4,447.64,0,1790.56,Cash,Staff_005,15,1.5
+ORD-00641,2025-10-14,Mandaluyong,Delivery,Dessert,Chocolate Cake,3,213.43,0,640.29,Maya,Staff_010,32,3.9
+ORD-00642,2024-10-10,Makati,Dine-in,Main Course,Beef Steak,6,561.81,10,3033.77,Cash,Staff_021,19,3.7
+ORD-00643,2025-06-17,Mandaluyong,Dine-in,Appetizer,Garlic Bread,5,89.01,0,445.05,Maya,Staff_024,11,4.5
+ORD-00644,2025-05-11,Pasig,Dine-in,Dessert,Ice Cream,4,184.06,20,588.99,Credit Card,Staff_006,50,3.6
+ORD-00645,2025-10-03,BGC,Takeout,Beverage,Milkshake,2,168.57,5,320.28,Maya,Staff_013,56,2.3
+ORD-00646,2024-09-01,Quezon City,Dine-in,Side Dish,Mashed Potato,3,114.43,15,291.8,Cash,Staff_009,13,3.7
+ORD-00647,2024-10-08,Alabang,Dine-in,Appetizer,Chicken Wings,1,134.81,0,134.81,Maya,Staff_029,37,3.1
+ORD-00648,2025-03-26,Makati,Takeout,Beverage,Coffee,2,177.27,0,354.54,Maya,Staff_006,12,1.9
+ORD-00649,2024-03-20,Makati,Delivery,Main Course,Pork Ribs,1,355.65,0,355.65,Maya,Staff_012,45,3.1
+ORD-00650,2025-12-31,Makati,Delivery,Appetizer,Soup of the Day,5,86.01,0,430.05,Credit Card,Staff_024,41,
+ORD-00651,2024-10-19,Pasig,Dine-in,Beverage,Iced Tea,1,157.58,0,157.58,Credit Card,Staff_001,55,4.5
+ORD-00652,2024-08-28,Mandaluyong,Takeout,Dessert,Chocolate Cake,2,203.64,0,407.28,Maya,Staff_014,30,1.9
+ORD-00653,2024-10-05,BGC,Dine-in,Main Course,Grilled Chicken,1,590.9,0,590.9,Debit Card,Staff_026,58,4.7
+ORD-00654,2024-12-09,Alabang,Delivery,Beverage,Soda,3,103.23,10,278.72,Cash,Staff_010,53,2.2
+ORD-00655,2024-11-23,Quezon City,Takeout,Main Course,Beef Steak,3,520.71,10,1405.92,Cash,Staff_005,45,
+ORD-00656,2025-07-07,Pasig,Dine-in,Beverage,Milkshake,2,111.12,10,200.02,Credit Card,Staff_002,21,3.4
+ORD-00657,2024-03-23,Pasig,Delivery,Side Dish,Mixed Veggies,6,61.59,0,369.54,Debit Card,Staff_015,58,2.0
+ORD-00658,2024-05-21,Quezon City,Delivery,Dessert,Cheesecake,4,200.66,0,802.64,Debit Card,Staff_014,40,2.4
+ORD-00659,2024-06-03,BGC,Delivery,Appetizer,Chicken Wings,6,186.84,10,1008.94,Debit Card,Staff_023,15,3.1
+ORD-00660,2024-08-24,Makati,Dine-in,Beverage,Milkshake,1,61.16,0,61.16,Cash,Staff_029,25,4.1
+ORD-00661,2025-01-27,Makati,Takeout,Main Course,Beef Steak,2,305.36,10,549.65,Credit Card,Staff_018,18,3.5
+ORD-00662,2025-12-11,Makati,Delivery,Dessert,Tiramisu,1,174.14,0,174.14,Credit Card,Staff_028,10,
+ORD-00663,2024-06-05,BGC,Takeout,Appetizer,Garlic Bread,2,119.44,0,238.88,Cash,Staff_008,10,2.5
+ORD-00664,2025-12-24,Mandaluyong,Delivery,Main Course,Pasta Carbonara,1,607.81,0,607.81,Maya,Staff_013,6,1.2
+ORD-00665,2024-08-07,Mandaluyong,Dine-in,Dessert,Tiramisu,4,214.16,15,728.14,Debit Card,Staff_005,32,
+ORD-00666,2024-03-06,Pasig,Delivery,Main Course,Salmon Fillet,2,357.32,20,571.71,GCash,Staff_027,5,
+ORD-00667,2025-02-28,Alabang,Delivery,Dessert,Cheesecake,3,185.3,0,555.9,GCash,Staff_021,45,2.2
+ORD-00668,2025-02-21,Alabang,Takeout,Appetizer,Spring Rolls,4,124.71,10,448.96,Maya,Staff_012,54,3.5
+ORD-00669,2024-12-04,Alabang,Delivery,Appetizer,Garlic Bread,3,121.13,0,363.39,Credit Card,Staff_007,42,3.4
+ORD-00670,2025-07-09,Makati,Dine-in,Main Course,Grilled Chicken,4,295.53,0,1182.12,Credit Card,Staff_013,14,2.9
+ORD-00671,2025-04-22,Mandaluyong,Delivery,Dessert,Tiramisu,3,142.03,0,426.09,Cash,Staff_014,6,3.5
+ORD-00672,2025-03-01,Pasig,Takeout,Beverage,Iced Tea,4,114.78,0,459.12,Debit Card,Staff_029,44,3.7
+ORD-00673,2024-03-04,Makati,Takeout,Appetizer,Garlic Bread,6,180.29,10,973.57,GCash,Staff_014,50,2.3
+ORD-00674,2024-07-30,Pasig,Delivery,Beverage,Coffee,1,142.79,0,142.79,Maya,Staff_015,39,1.0
+ORD-00675,2025-03-06,Pasig,Delivery,Beverage,Iced Tea,3,117.39,10,316.95,GCash,Staff_024,10,4.4
+ORD-00676,2025-02-02,Alabang,Dine-in,Side Dish,Mashed Potato,1,92.17,5,87.56,Debit Card,Staff_015,41,2.0
+ORD-00677,2025-08-21,BGC,Dine-in,Main Course,Beef Steak,2,604.45,0,1208.9,Cash,Staff_015,29,3.5
+ORD-00678,2025-12-13,Pasig,Dine-in,Main Course,Pork Ribs,1,316.71,0,316.71,Maya,Staff_013,6,4.2
+ORD-00679,2024-01-21,Alabang,Delivery,Main Course,Pork Ribs,3,303.0,0,909.0,Cash,Staff_015,52,3.3
+ORD-00680,2025-08-12,Pasig,Dine-in,Dessert,Leche Flan,4,184.43,5,700.83,Cash,Staff_012,51,4.5
+ORD-00681,2025-01-24,Mandaluyong,Delivery,Appetizer,Soup of the Day,1,197.79,15,168.12,Maya,Staff_011,13,2.2
+ORD-00682,2025-05-03,BGC,Takeout,Appetizer,Spring Rolls,5,181.32,0,906.6,Maya,Staff_011,34,4.9
+ORD-00683,2024-01-07,Makati,Dine-in,Side Dish,Mixed Veggies,4,60.37,0,241.48,Maya,Staff_022,45,
+ORD-00684,2024-12-26,Pasig,Dine-in,Side Dish,French Fries,2,141.12,5,268.13,Cash,Staff_013,45,1.8
+ORD-00685,2024-11-01,Makati,Takeout,Side Dish,Coleslaw,2,98.27,0,196.54,GCash,Staff_005,54,1.8
+ORD-00686,2025-02-03,Mandaluyong,Dine-in,Beverage,Coffee,3,128.27,0,384.81,GCash,Staff_024,27,3.7
+ORD-00687,2025-03-05,Quezon City,Takeout,Main Course,Grilled Chicken,4,425.27,5,1616.03,GCash,Staff_017,16,2.3
+ORD-00688,2025-07-05,Quezon City,Delivery,Dessert,Tiramisu,1,169.47,5,161.0,Cash,Staff_007,20,2.7
+ORD-00689,2025-07-13,BGC,Dine-in,Appetizer,Soup of the Day,1,173.5,0,173.5,Maya,Staff_008,46,4.5
+ORD-00690,2025-09-09,Quezon City,Delivery,Dessert,Leche Flan,6,169.48,15,864.35,GCash,Staff_007,19,4.7
+ORD-00691,2024-08-13,Pasig,Delivery,Main Course,Grilled Chicken,2,595.03,10,1071.05,Credit Card,Staff_023,24,2.9
+ORD-00692,2025-05-14,Makati,Takeout,Main Course,Pork Ribs,4,601.98,10,2167.13,Cash,Staff_007,17,3.9
+ORD-00693,2024-08-12,BGC,Dine-in,Appetizer,Caesar Salad,4,167.27,15,568.72,Maya,Staff_019,39,2.5
+ORD-00694,2024-10-06,BGC,Delivery,Beverage,Iced Tea,2,167.01,20,267.22,Maya,Staff_007,58,5.0
+ORD-00695,2025-03-22,Makati,Delivery,Side Dish,Mashed Potato,6,98.31,15,501.38,Cash,Staff_028,20,
+ORD-00696,2025-05-12,Mandaluyong,Dine-in,Beverage,Soda,1,118.57,15,100.78,GCash,Staff_024,51,
+ORD-00697,2024-01-30,Makati,Takeout,Main Course,Grilled Chicken,2,605.04,5,1149.58,GCash,Staff_022,54,2.8
+ORD-00698,2025-02-02,BGC,Takeout,Main Course,Beef Steak,4,426.28,10,1534.61,Cash,Staff_026,56,
+ORD-00699,2024-12-10,Pasig,Delivery,Beverage,Fresh Juice,6,67.6,0,405.6,Credit Card,Staff_020,55,2.1
+ORD-00700,2025-11-15,Alabang,Takeout,Side Dish,Mixed Veggies,1,115.5,0,115.5,Credit Card,Staff_012,29,3.9
+ORD-00701,2025-11-26,Mandaluyong,Dine-in,Side Dish,Steamed Rice,5,51.24,0,256.2,Credit Card,Staff_029,54,2.0
+ORD-00702,2025-02-18,Mandaluyong,Takeout,Main Course,Salmon Fillet,6,597.33,20,2867.18,Debit Card,Staff_015,21,
+ORD-00703,2024-06-18,Makati,Takeout,Side Dish,Steamed Rice,2,102.48,0,204.96,Cash,Staff_018,47,1.1
+ORD-00704,2025-04-23,Makati,Delivery,Side Dish,Coleslaw,4,124.36,15,422.82,Credit Card,Staff_028,8,4.1
+ORD-00705,2024-05-10,Alabang,Delivery,Appetizer,Chicken Wings,4,166.85,20,533.92,Debit Card,Staff_025,22,1.8
+ORD-00706,2025-09-29,BGC,Dine-in,Appetizer,Soup of the Day,6,106.88,15,545.09,Credit Card,Staff_026,10,4.2
+ORD-00707,2025-06-30,Makati,Delivery,Dessert,Tiramisu,3,214.25,20,514.2,Credit Card,Staff_014,14,4.9
+ORD-00708,2024-01-28,Makati,Takeout,Beverage,Fresh Juice,3,164.78,10,444.91,Maya,Staff_012,45,1.3
+ORD-00709,2025-02-07,Makati,Dine-in,Main Course,Pasta Carbonara,2,457.64,0,915.28,Cash,Staff_021,6,1.5
+ORD-00710,2025-08-29,BGC,Dine-in,Side Dish,Steamed Rice,6,118.82,20,570.34,Cash,Staff_010,45,2.5
+ORD-00711,2025-07-31,Pasig,Dine-in,Dessert,Ice Cream,6,170.37,20,817.78,Debit Card,Staff_007,42,2.7
+ORD-00712,2025-11-09,BGC,Dine-in,Appetizer,Soup of the Day,1,131.94,5,125.34,Credit Card,Staff_013,60,4.1
+ORD-00713,2024-01-28,Quezon City,Delivery,Side Dish,French Fries,6,122.67,10,662.42,GCash,Staff_005,11,2.2
+ORD-00714,2024-03-26,Makati,Dine-in,Beverage,Iced Tea,5,117.83,0,589.15,GCash,Staff_016,12,1.2
+ORD-00715,2025-10-20,Quezon City,Dine-in,Appetizer,Chicken Wings,5,159.65,0,798.25,Debit Card,Staff_004,34,4.4
+ORD-00716,2025-03-14,Quezon City,Takeout,Main Course,Beef Steak,1,506.56,20,405.25,Maya,Staff_018,43,1.3
+ORD-00717,2024-05-18,Mandaluyong,Delivery,Side Dish,French Fries,3,64.87,20,155.69,Credit Card,Staff_021,12,3.5
+ORD-00718,2025-04-17,Alabang,Delivery,Dessert,Cheesecake,4,197.44,15,671.3,Maya,Staff_015,11,4.0
+ORD-00719,2024-07-05,BGC,Dine-in,Main Course,Pasta Carbonara,6,606.82,5,3458.87,Credit Card,Staff_010,14,2.9
+ORD-00720,2024-02-21,Quezon City,Dine-in,Side Dish,French Fries,3,111.29,0,333.87,Credit Card,Staff_029,23,3.1
+ORD-00721,2024-09-23,BGC,Dine-in,Side Dish,Mashed Potato,2,51.16,5,97.2,Debit Card,Staff_027,21,3.0
+ORD-00722,2025-01-23,Mandaluyong,Dine-in,Side Dish,Steamed Rice,3,143.44,0,430.32,Credit Card,Staff_025,16,3.6
+ORD-00723,2024-12-01,Pasig,Delivery,Side Dish,Steamed Rice,1,100.56,15,85.48,Credit Card,Staff_028,10,4.6
+ORD-00724,2024-08-04,Pasig,Takeout,Side Dish,Coleslaw,6,96.93,15,494.34,GCash,Staff_020,9,2.6
+ORD-00725,2025-04-10,Alabang,Takeout,Main Course,Grilled Chicken,2,448.33,15,762.16,Cash,Staff_014,36,2.5
+ORD-00726,2024-11-30,Makati,Dine-in,Beverage,Milkshake,1,79.85,20,63.88,Credit Card,Staff_002,59,2.5
+ORD-00727,2024-12-11,Alabang,Delivery,Beverage,Iced Tea,2,150.17,5,285.32,Cash,Staff_007,28,1.3
+ORD-00728,2025-01-23,Makati,Dine-in,Main Course,Salmon Fillet,6,378.25,5,2156.03,Maya,Staff_007,58,1.9
+ORD-00729,2024-10-11,Makati,Takeout,Beverage,Fresh Juice,4,99.71,0,398.84,Credit Card,Staff_011,18,3.5
+ORD-00730,2025-03-07,Quezon City,Delivery,Dessert,Leche Flan,3,126.16,0,378.48,GCash,Staff_018,30,2.7
+ORD-00731,2024-09-15,Mandaluyong,Delivery,Dessert,Leche Flan,1,155.9,0,155.9,Maya,Staff_029,11,2.3
+ORD-00732,2024-03-24,BGC,Dine-in,Main Course,Beef Steak,2,470.2,20,752.32,GCash,Staff_006,36,
+ORD-00733,2025-04-26,Pasig,Delivery,Dessert,Tiramisu,3,139.22,10,375.89,GCash,Staff_022,55,3.6
+ORD-00734,2024-01-20,Alabang,Delivery,Main Course,Grilled Chicken,5,576.84,0,2884.2,Debit Card,Staff_013,6,2.2
+ORD-00735,2025-07-06,Alabang,Dine-in,Dessert,Leche Flan,1,100.25,0,100.25,GCash,Staff_030,31,4.7
+ORD-00736,2024-02-23,Quezon City,Takeout,Appetizer,Soup of the Day,4,133.3,5,506.54,Cash,Staff_017,9,2.4
+ORD-00737,2024-12-24,BGC,Dine-in,Main Course,Salmon Fillet,2,479.21,0,958.42,Cash,Staff_014,36,3.7
+ORD-00738,2024-08-17,Pasig,Takeout,Side Dish,Coleslaw,1,58.8,15,49.98,GCash,Staff_006,45,4.3
+ORD-00739,2025-10-27,Alabang,Delivery,Dessert,Cheesecake,1,154.8,15,131.58,Cash,Staff_015,9,3.4
+ORD-00740,2024-03-11,Quezon City,Takeout,Appetizer,Soup of the Day,5,117.93,0,589.65,Maya,Staff_001,18,4.0
+ORD-00741,2025-10-29,Quezon City,Dine-in,Main Course,Salmon Fillet,6,642.27,20,3082.9,Cash,Staff_023,48,
+ORD-00742,2024-02-11,Mandaluyong,Takeout,Dessert,Tiramisu,4,186.88,20,598.02,Credit Card,Staff_007,31,2.4
+ORD-00743,2024-02-01,Quezon City,Dine-in,Side Dish,Mixed Veggies,6,51.78,0,310.68,Maya,Staff_013,29,4.3
+ORD-00744,2024-09-10,Alabang,Delivery,Dessert,Chocolate Cake,5,142.45,5,676.64,Cash,Staff_019,25,3.1
+ORD-00745,2024-07-23,BGC,Takeout,Appetizer,Garlic Bread,2,84.3,5,160.17,Debit Card,Staff_022,45,1.9
+ORD-00746,2024-01-21,Mandaluyong,Takeout,Beverage,Soda,3,125.89,0,377.67,Maya,Staff_006,33,3.1
+ORD-00747,2025-09-28,Quezon City,Dine-in,Beverage,Coffee,1,159.11,0,159.11,Debit Card,Staff_009,56,2.8
+ORD-00748,2024-06-05,Quezon City,Dine-in,Appetizer,Chicken Wings,2,175.01,5,332.52,Debit Card,Staff_024,15,1.8
+ORD-00749,2024-09-01,Alabang,Takeout,Appetizer,Spring Rolls,2,195.58,0,391.16,Credit Card,Staff_022,16,2.8
+ORD-00750,2024-05-09,Mandaluyong,Dine-in,Main Course,Pork Ribs,4,505.02,0,2020.08,Credit Card,Staff_019,24,3.3
+ORD-00751,2025-04-29,Mandaluyong,Dine-in,Beverage,Milkshake,1,166.81,5,158.47,Cash,Staff_025,5,4.0
+ORD-00752,2025-11-16,Makati,Takeout,Main Course,Salmon Fillet,6,474.93,5,2707.1,Cash,Staff_005,16,4.3
+ORD-00753,2024-04-27,Makati,Takeout,Dessert,Chocolate Cake,5,175.1,20,700.4,GCash,Staff_021,47,2.7
+ORD-00754,2025-07-31,Quezon City,Delivery,Appetizer,Spring Rolls,3,134.74,0,404.22,Credit Card,Staff_013,41,3.8
+ORD-00755,2024-08-11,Pasig,Takeout,Main Course,Pork Ribs,6,386.34,0,2318.04,Cash,Staff_019,45,1.1
+ORD-00756,2025-04-21,Alabang,Takeout,Appetizer,Caesar Salad,1,179.04,20,143.23,Maya,Staff_026,43,1.6
+ORD-00757,2025-12-17,Mandaluyong,Dine-in,Main Course,Beef Steak,1,576.64,0,576.64,Cash,Staff_026,59,4.2
+ORD-00758,2024-09-19,Pasig,Takeout,Dessert,Leche Flan,3,199.76,10,539.35,Cash,Staff_007,7,1.8
+ORD-00759,2025-01-12,Quezon City,Takeout,Dessert,Chocolate Cake,6,133.16,10,719.06,Maya,Staff_005,12,
+ORD-00760,2024-06-20,Makati,Delivery,Side Dish,Steamed Rice,2,126.74,0,253.48,Maya,Staff_014,26,1.4
+ORD-00761,2025-09-12,BGC,Takeout,Beverage,Soda,6,131.99,10,712.75,Maya,Staff_011,27,2.2
+ORD-00762,2025-09-13,BGC,Takeout,Side Dish,Steamed Rice,5,121.67,0,608.35,Debit Card,Staff_015,35,3.2
+ORD-00763,2024-04-27,Mandaluyong,Delivery,Beverage,Milkshake,1,103.6,5,98.42,Maya,Staff_008,44,3.4
+ORD-00764,2024-06-16,BGC,Delivery,Dessert,Tiramisu,2,148.83,20,238.13,Credit Card,Staff_028,43,1.3
+ORD-00765,2024-11-14,Quezon City,Takeout,Main Course,Pasta Carbonara,4,288.97,15,982.5,Debit Card,Staff_024,39,1.9
+ORD-00766,2024-04-20,Alabang,Delivery,Appetizer,Chicken Wings,2,159.07,20,254.51,Cash,Staff_005,5,2.5
+ORD-00767,2025-08-15,Mandaluyong,Delivery,Dessert,Ice Cream,3,90.29,0,270.87,GCash,Staff_025,15,4.4
+ORD-00768,2024-01-27,BGC,Dine-in,Dessert,Cheesecake,5,136.17,0,680.85,Maya,Staff_030,38,5.0
+ORD-00769,2024-11-15,Makati,Dine-in,Main Course,Pasta Carbonara,6,503.46,10,2718.68,Maya,Staff_016,52,2.9
+ORD-00770,2025-08-12,Quezon City,Delivery,Dessert,Tiramisu,3,193.99,15,494.67,GCash,Staff_011,21,4.6
+ORD-00771,2025-11-24,Alabang,Takeout,Dessert,Ice Cream,4,161.2,0,644.8,Credit Card,Staff_020,12,1.8
+ORD-00772,2025-01-19,BGC,Dine-in,Main Course,Pasta Carbonara,6,399.56,20,1917.89,GCash,Staff_030,17,3.7
+ORD-00773,2025-02-10,Makati,Delivery,Dessert,Cheesecake,2,103.82,0,207.64,Debit Card,Staff_025,43,4.8
+ORD-00774,2024-07-22,BGC,Delivery,Beverage,Fresh Juice,1,167.63,10,150.87,GCash,Staff_020,6,3.7
+ORD-00775,2024-03-18,Alabang,Dine-in,Beverage,Milkshake,6,119.09,5,678.81,Debit Card,Staff_017,39,5.0
+ORD-00776,2025-08-29,Pasig,Delivery,Beverage,Fresh Juice,4,158.62,5,602.76,Cash,Staff_024,6,
+ORD-00777,2025-12-08,Alabang,Takeout,Beverage,Coffee,3,149.1,10,402.57,Maya,Staff_021,38,2.0
+ORD-00778,2025-10-04,Pasig,Takeout,Dessert,Leche Flan,6,143.2,5,816.24,Maya,Staff_029,37,4.5
+ORD-00779,2024-09-05,Makati,Delivery,Appetizer,Spring Rolls,2,110.51,0,221.02,Debit Card,Staff_002,53,1.2
+ORD-00780,2024-04-14,Makati,Delivery,Beverage,Fresh Juice,3,83.51,10,225.48,Credit Card,Staff_022,14,4.5
+ORD-00781,2025-12-14,Pasig,Takeout,Beverage,Soda,1,74.49,0,74.49,Credit Card,Staff_004,18,4.4
+ORD-00782,2024-11-04,Makati,Dine-in,Dessert,Tiramisu,4,200.79,10,722.84,Credit Card,Staff_026,60,4.3
+ORD-00783,2025-12-01,Quezon City,Takeout,Side Dish,Mixed Veggies,6,71.56,0,429.36,Debit Card,Staff_003,28,1.7
+ORD-00784,2025-09-06,Quezon City,Delivery,Dessert,Chocolate Cake,4,197.19,5,749.32,Credit Card,Staff_003,12,4.6
+ORD-00785,2024-05-03,Mandaluyong,Delivery,Main Course,Pork Ribs,5,326.23,5,1549.59,Credit Card,Staff_001,18,1.4
+ORD-00786,2025-08-02,Pasig,Delivery,Beverage,Iced Tea,3,100.55,0,301.65,Credit Card,Staff_001,6,4.5
+ORD-00787,2024-02-12,Quezon City,Delivery,Main Course,Pasta Carbonara,5,552.86,0,2764.3,Cash,Staff_030,25,3.2
+ORD-00788,2024-12-21,Makati,Takeout,Beverage,Fresh Juice,6,65.58,0,393.48,Cash,Staff_028,13,3.9
+ORD-00789,2025-06-29,Makati,Dine-in,Side Dish,Steamed Rice,4,113.32,20,362.62,Maya,Staff_028,19,2.6
+ORD-00790,2025-03-14,Quezon City,Delivery,Appetizer,Soup of the Day,2,160.66,15,273.12,GCash,Staff_002,10,1.3
+ORD-00791,2025-11-08,Mandaluyong,Dine-in,Side Dish,Mixed Veggies,5,62.32,10,280.44,Debit Card,Staff_011,51,4.1
+ORD-00792,2025-01-14,Pasig,Takeout,Dessert,Cheesecake,2,205.93,5,391.27,Cash,Staff_028,49,2.0
+ORD-00793,2024-03-11,Pasig,Dine-in,Dessert,Tiramisu,5,149.46,20,597.84,Credit Card,Staff_003,13,1.3
+ORD-00794,2025-06-02,Makati,Takeout,Main Course,Pasta Carbonara,3,485.73,5,1384.33,Credit Card,Staff_011,22,4.0
+ORD-00795,2025-10-25,Pasig,Takeout,Main Course,Pasta Carbonara,3,451.68,10,1219.54,GCash,Staff_030,22,1.0
+ORD-00796,2024-12-15,Pasig,Dine-in,Dessert,Tiramisu,6,215.3,20,1033.44,Credit Card,Staff_029,35,1.5
+ORD-00797,2024-01-13,Pasig,Dine-in,Dessert,Tiramisu,4,90.56,0,362.24,GCash,Staff_012,17,1.3
+ORD-00798,2025-03-06,Makati,Delivery,Dessert,Tiramisu,3,185.71,10,501.42,GCash,Staff_007,10,2.8
+ORD-00799,2025-05-16,BGC,Delivery,Beverage,Fresh Juice,5,126.39,15,537.16,Maya,Staff_024,27,4.4
+ORD-00800,2024-04-18,BGC,Delivery,Side Dish,Mashed Potato,5,93.28,0,466.4,Debit Card,Staff_005,50,3.4
+ORD-00801,2025-03-19,Pasig,Dine-in,Beverage,Milkshake,2,130.21,0,260.42,Debit Card,Staff_007,40,3.1
+ORD-00802,2025-01-05,BGC,Takeout,Appetizer,Caesar Salad,1,190.92,15,162.28,Debit Card,Staff_010,46,3.7
+ORD-00803,2025-10-12,Alabang,Dine-in,Beverage,Fresh Juice,5,153.73,15,653.35,Debit Card,Staff_027,23,1.6
+ORD-00804,2025-04-15,Pasig,Takeout,Dessert,Leche Flan,2,208.32,0,416.64,GCash,Staff_003,34,3.9
+ORD-00805,2025-12-25,Mandaluyong,Delivery,Beverage,Iced Tea,4,143.02,15,486.27,Credit Card,Staff_012,52,1.2
+ORD-00806,2024-06-05,Makati,Takeout,Main Course,Pork Ribs,3,319.46,15,814.62,GCash,Staff_020,56,2.2
+ORD-00807,2025-03-21,Alabang,Takeout,Dessert,Ice Cream,3,195.98,10,529.15,Maya,Staff_030,36,1.2
+ORD-00808,2024-06-29,Quezon City,Delivery,Side Dish,Mixed Veggies,5,60.36,20,241.44,GCash,Staff_011,32,4.7
+ORD-00809,2025-06-18,Makati,Takeout,Beverage,Soda,3,138.9,5,395.86,Credit Card,Staff_019,37,1.8
+ORD-00810,2025-10-28,Mandaluyong,Delivery,Dessert,Ice Cream,4,168.8,0,675.2,Debit Card,Staff_029,30,5.0
+ORD-00811,2024-10-03,Quezon City,Delivery,Main Course,Pasta Carbonara,1,378.74,10,340.87,Cash,Staff_027,17,3.7
+ORD-00812,2025-09-22,Makati,Dine-in,Main Course,Salmon Fillet,6,602.56,10,3253.82,Maya,Staff_015,21,4.5
+ORD-00813,2025-07-05,Mandaluyong,Takeout,Beverage,Coffee,5,110.24,5,523.64,Cash,Staff_016,16,1.2
+ORD-00814,2025-05-10,Quezon City,Delivery,Dessert,Cheesecake,4,169.17,0,676.68,Credit Card,Staff_011,17,2.3
+ORD-00815,2025-04-21,Quezon City,Dine-in,Side Dish,Mixed Veggies,6,119.25,10,643.95,Credit Card,Staff_023,48,4.7
+ORD-00816,2025-03-22,Mandaluyong,Delivery,Appetizer,Caesar Salad,2,109.79,0,219.58,Cash,Staff_006,59,1.5
+ORD-00817,2025-08-29,BGC,Takeout,Main Course,Salmon Fillet,1,409.15,20,327.32,Credit Card,Staff_010,50,2.3
+ORD-00818,2024-10-01,Makati,Dine-in,Appetizer,Caesar Salad,5,121.14,5,575.41,Cash,Staff_010,22,2.3
+ORD-00819,2024-11-26,Quezon City,Dine-in,Side Dish,Coleslaw,3,79.42,0,238.26,Credit Card,Staff_004,30,1.9
+ORD-00820,2024-09-08,Alabang,Takeout,Beverage,Milkshake,5,156.58,0,782.9,Credit Card,Staff_026,11,2.5
+ORD-00821,2024-03-29,Mandaluyong,Takeout,Main Course,Pork Ribs,2,305.27,5,580.01,Maya,Staff_018,42,2.6
+ORD-00822,2024-10-12,Pasig,Takeout,Appetizer,Chicken Wings,3,152.3,0,456.9,GCash,Staff_006,55,1.4
+ORD-00823,2025-04-06,Pasig,Takeout,Main Course,Grilled Chicken,6,604.57,10,3264.68,Cash,Staff_029,54,1.4
+ORD-00824,2024-09-06,Alabang,Delivery,Appetizer,Soup of the Day,1,141.48,0,141.48,Debit Card,Staff_029,42,3.8
+ORD-00825,2025-04-20,Alabang,Dine-in,Dessert,Cheesecake,6,199.6,15,1017.96,Maya,Staff_005,24,3.5
+ORD-00826,2025-08-06,Makati,Dine-in,Dessert,Ice Cream,5,161.21,20,644.84,Maya,Staff_006,15,3.7
+ORD-00827,2025-09-16,Makati,Takeout,Beverage,Coffee,4,97.67,10,351.61,GCash,Staff_014,55,3.4
+ORD-00828,2025-11-15,Mandaluyong,Takeout,Side Dish,Mashed Potato,2,123.68,20,197.89,Credit Card,Staff_004,18,3.6
+ORD-00829,2025-01-23,Pasig,Dine-in,Main Course,Beef Steak,5,471.43,20,1885.72,Debit Card,Staff_018,51,3.8
+ORD-00830,2024-12-10,Alabang,Takeout,Side Dish,Coleslaw,6,71.73,5,408.86,Maya,Staff_030,36,3.5
+ORD-00831,2024-01-30,Alabang,Delivery,Appetizer,Caesar Salad,4,105.17,0,420.68,Maya,Staff_020,32,4.0
+ORD-00832,2025-05-21,Quezon City,Dine-in,Beverage,Coffee,5,145.73,5,692.22,Credit Card,Staff_014,33,1.2
+ORD-00833,2024-11-28,Mandaluyong,Dine-in,Dessert,Leche Flan,2,179.26,15,304.74,Maya,Staff_006,32,1.8
+ORD-00834,2024-07-05,Pasig,Takeout,Dessert,Leche Flan,5,209.75,15,891.44,Debit Card,Staff_018,43,1.2
+ORD-00835,2025-05-14,Pasig,Delivery,Beverage,Iced Tea,3,75.92,0,227.76,GCash,Staff_018,52,2.3
+ORD-00836,2024-08-05,Mandaluyong,Takeout,Main Course,Pasta Carbonara,3,534.16,0,1602.48,Debit Card,Staff_021,22,4.1
+ORD-00837,2024-12-29,Alabang,Delivery,Side Dish,Mashed Potato,4,147.52,0,590.08,Maya,Staff_016,57,4.9
+ORD-00838,2024-09-21,Mandaluyong,Delivery,Appetizer,Spring Rolls,6,101.34,20,486.43,Cash,Staff_023,25,1.9
+ORD-00839,2024-12-14,Mandaluyong,Delivery,Side Dish,Steamed Rice,3,104.25,0,312.75,GCash,Staff_009,44,1.8
+ORD-00840,2024-10-13,Quezon City,Takeout,Dessert,Cheesecake,1,172.79,10,155.51,Debit Card,Staff_023,11,3.7
+ORD-00841,2025-09-02,BGC,Delivery,Beverage,Soda,1,145.24,20,116.19,GCash,Staff_028,43,3.8
+ORD-00842,2025-12-19,Pasig,Takeout,Dessert,Cheesecake,5,188.9,15,802.82,GCash,Staff_029,29,2.5
+ORD-00843,2024-10-09,Pasig,Takeout,Dessert,Tiramisu,6,163.1,20,782.88,Credit Card,Staff_008,32,3.5
+ORD-00844,2025-07-23,Alabang,Dine-in,Appetizer,Spring Rolls,1,149.94,0,149.94,GCash,Staff_004,17,1.3
+ORD-00845,2024-01-11,BGC,Takeout,Main Course,Salmon Fillet,1,627.07,20,501.66,GCash,Staff_022,41,
+ORD-00846,2025-06-13,BGC,Delivery,Main Course,Beef Steak,2,534.05,0,1068.1,Maya,Staff_005,27,1.5
+ORD-00847,2024-07-14,Makati,Takeout,Appetizer,Spring Rolls,2,160.91,15,273.55,Debit Card,Staff_030,28,4.3
+ORD-00848,2024-03-28,Quezon City,Delivery,Beverage,Fresh Juice,1,167.26,0,167.26,Maya,Staff_015,45,1.3
+ORD-00849,2024-09-04,Alabang,Takeout,Side Dish,Mashed Potato,2,103.39,5,196.44,Cash,Staff_004,57,3.9
+ORD-00850,2025-02-20,Quezon City,Takeout,Beverage,Milkshake,1,165.3,10,148.77,GCash,Staff_025,9,3.4
+ORD-00851,2025-05-15,Makati,Delivery,Side Dish,Coleslaw,4,92.24,0,368.96,Debit Card,Staff_002,33,2.8
+ORD-00852,2025-07-22,BGC,Takeout,Main Course,Salmon Fillet,2,255.11,5,484.71,GCash,Staff_005,15,4.1
+ORD-00853,2024-09-03,Mandaluyong,Takeout,Dessert,Leche Flan,1,103.84,10,93.46,Cash,Staff_029,7,2.4
+ORD-00854,2025-12-08,Quezon City,Dine-in,Dessert,Cheesecake,1,139.51,10,125.56,GCash,Staff_013,37,2.8
+ORD-00855,2025-05-02,Quezon City,Dine-in,Beverage,Milkshake,5,66.37,5,315.26,Maya,Staff_016,21,4.3
+ORD-00856,2025-10-23,Mandaluyong,Delivery,Appetizer,Spring Rolls,6,86.79,0,520.74,Cash,Staff_013,42,
+ORD-00857,2025-12-29,Pasig,Dine-in,Side Dish,Coleslaw,4,76.7,0,306.8,Debit Card,Staff_016,31,1.3
+ORD-00858,2025-05-17,Makati,Takeout,Dessert,Leche Flan,6,192.12,15,979.81,Credit Card,Staff_006,23,1.6
+ORD-00859,2025-04-03,Mandaluyong,Takeout,Beverage,Soda,4,178.02,0,712.08,Cash,Staff_025,43,2.9
+ORD-00860,2024-01-18,Quezon City,Takeout,Appetizer,Chicken Wings,5,162.01,0,810.05,Credit Card,Staff_001,57,3.2
+ORD-00861,2024-04-05,Quezon City,Delivery,Main Course,Pork Ribs,5,308.57,10,1388.57,Maya,Staff_019,46,
+ORD-00862,2024-10-28,Quezon City,Takeout,Appetizer,Chicken Wings,6,87.44,20,419.71,Cash,Staff_023,38,1.8
+ORD-00863,2024-08-14,Alabang,Delivery,Main Course,Grilled Chicken,5,563.74,15,2395.89,Cash,Staff_027,27,
+ORD-00864,2025-02-18,Quezon City,Dine-in,Beverage,Fresh Juice,3,84.48,0,253.44,Debit Card,Staff_012,30,4.7
+ORD-00865,2025-12-09,Alabang,Dine-in,Appetizer,Soup of the Day,1,144.94,5,137.69,GCash,Staff_030,6,2.5
+ORD-00866,2024-09-06,Mandaluyong,Delivery,Beverage,Iced Tea,3,103.04,15,262.75,Credit Card,Staff_015,12,5.0
+ORD-00867,2024-11-09,Makati,Dine-in,Main Course,Pork Ribs,2,431.04,0,862.08,GCash,Staff_019,16,1.2
+ORD-00868,2025-11-10,Makati,Takeout,Dessert,Ice Cream,5,170.09,0,850.45,GCash,Staff_019,56,3.3
+ORD-00869,2025-08-18,Quezon City,Delivery,Dessert,Ice Cream,6,177.82,10,960.23,Maya,Staff_006,25,4.8
+ORD-00870,2025-01-12,Mandaluyong,Delivery,Main Course,Beef Steak,1,474.75,0,474.75,Maya,Staff_015,32,3.0
+ORD-00871,2025-04-29,Alabang,Delivery,Side Dish,Steamed Rice,1,72.43,10,65.19,Debit Card,Staff_029,55,3.6
+ORD-00872,2025-07-20,Quezon City,Dine-in,Side Dish,Coleslaw,2,114.71,10,206.48,Cash,Staff_001,16,2.0
+ORD-00873,2025-06-27,Quezon City,Delivery,Dessert,Ice Cream,6,140.56,5,801.19,Debit Card,Staff_016,27,2.4
+ORD-00874,2024-12-18,BGC,Dine-in,Dessert,Tiramisu,4,156.42,20,500.54,Credit Card,Staff_022,20,3.6
+ORD-00875,2025-03-11,Pasig,Dine-in,Appetizer,Soup of the Day,1,175.62,0,175.62,Maya,Staff_019,9,4.8
+ORD-00876,2025-07-17,Pasig,Delivery,Appetizer,Spring Rolls,4,163.54,20,523.33,Debit Card,Staff_012,18,3.4
+ORD-00877,2024-12-04,Makati,Takeout,Dessert,Cheesecake,6,180.08,0,1080.48,Credit Card,Staff_029,47,
+ORD-00878,2024-12-26,Pasig,Dine-in,Side Dish,Coleslaw,1,54.7,0,54.7,Credit Card,Staff_011,28,4.7
+ORD-00879,2025-12-20,Makati,Dine-in,Appetizer,Soup of the Day,3,125.79,0,377.37,Credit Card,Staff_003,28,4.9
+ORD-00880,2025-04-09,Pasig,Takeout,Main Course,Pasta Carbonara,5,416.63,10,1874.84,Cash,Staff_029,14,1.8
+ORD-00881,2024-10-04,Makati,Dine-in,Appetizer,Soup of the Day,6,174.57,0,1047.42,Credit Card,Staff_012,54,2.7
+ORD-00882,2024-11-09,Quezon City,Takeout,Appetizer,Caesar Salad,4,162.22,0,648.88,GCash,Staff_003,25,3.1
+ORD-00883,2024-09-14,Pasig,Takeout,Appetizer,Caesar Salad,3,195.9,15,499.55,Debit Card,Staff_006,12,3.9
+ORD-00884,2024-08-24,Alabang,Takeout,Beverage,Coffee,6,66.46,10,358.88,Debit Card,Staff_005,5,3.3
+ORD-00885,2024-05-03,Mandaluyong,Dine-in,Main Course,Salmon Fillet,1,547.47,20,437.98,Credit Card,Staff_020,25,2.1
+ORD-00886,2024-07-16,BGC,Takeout,Dessert,Leche Flan,5,116.4,0,582.0,Debit Card,Staff_010,49,2.6
+ORD-00887,2024-11-19,Pasig,Dine-in,Side Dish,Coleslaw,3,136.88,0,410.64,Debit Card,Staff_022,5,
+ORD-00888,2024-05-02,Makati,Delivery,Side Dish,French Fries,5,136.04,20,544.16,Debit Card,Staff_013,50,1.0
+ORD-00889,2025-07-02,Mandaluyong,Dine-in,Dessert,Tiramisu,1,147.6,0,147.6,Cash,Staff_030,26,2.7
+ORD-00890,2025-12-07,Makati,Dine-in,Beverage,Soda,6,87.07,20,417.94,Debit Card,Staff_005,18,3.9
+ORD-00891,2024-07-08,Quezon City,Dine-in,Side Dish,Mixed Veggies,1,113.38,0,113.38,GCash,Staff_004,34,1.7
+ORD-00892,2024-07-15,Mandaluyong,Takeout,Appetizer,Caesar Salad,3,165.15,0,495.45,Debit Card,Staff_030,41,1.7
+ORD-00893,2024-08-09,Mandaluyong,Takeout,Side Dish,Mashed Potato,1,86.77,5,82.43,Credit Card,Staff_026,55,4.3
+ORD-00894,2025-05-10,Quezon City,Dine-in,Main Course,Pasta Carbonara,2,485.35,15,825.1,Debit Card,Staff_022,25,4.0
+ORD-00895,2024-10-10,Makati,Dine-in,Main Course,Pork Ribs,5,545.38,10,2454.21,Credit Card,Staff_007,19,4.6
+ORD-00896,2025-08-26,Pasig,Dine-in,Dessert,Chocolate Cake,1,115.54,5,109.76,GCash,Staff_021,40,4.7
+ORD-00897,2025-06-21,BGC,Dine-in,Beverage,Milkshake,1,146.99,15,124.94,Credit Card,Staff_011,9,1.7
+ORD-00898,2025-09-03,Quezon City,Takeout,Beverage,Coffee,6,83.22,0,499.32,Cash,Staff_010,29,
+ORD-00899,2024-10-16,Quezon City,Dine-in,Side Dish,Steamed Rice,2,94.88,15,161.3,Credit Card,Staff_023,23,2.4
+ORD-00900,2024-04-12,Quezon City,Delivery,Beverage,Coffee,5,178.01,5,845.55,Debit Card,Staff_026,43,3.7
+ORD-00901,2024-07-17,Pasig,Dine-in,Beverage,Fresh Juice,4,68.94,5,261.97,Credit Card,Staff_026,18,
+ORD-00902,2024-10-30,BGC,Dine-in,Side Dish,French Fries,2,146.25,5,277.88,Credit Card,Staff_003,38,1.0
+ORD-00903,2024-08-20,BGC,Delivery,Main Course,Pork Ribs,2,544.03,5,1033.66,Debit Card,Staff_012,18,
+ORD-00904,2025-01-04,Alabang,Delivery,Appetizer,Garlic Bread,5,94.32,10,424.44,Debit Card,Staff_020,11,3.1
+ORD-00905,2024-07-02,BGC,Takeout,Dessert,Leche Flan,6,95.28,0,571.68,Maya,Staff_026,40,2.9
+ORD-00906,2024-11-05,BGC,Dine-in,Main Course,Pork Ribs,2,361.64,15,614.79,Credit Card,Staff_016,22,2.3
+ORD-00907,2024-01-15,Mandaluyong,Takeout,Beverage,Milkshake,5,91.71,0,458.55,GCash,Staff_001,50,4.3
+ORD-00908,2025-12-26,Alabang,Dine-in,Beverage,Milkshake,6,79.31,5,452.07,Cash,Staff_020,43,2.5
+ORD-00909,2025-06-30,Makati,Takeout,Side Dish,Steamed Rice,2,134.6,0,269.2,Maya,Staff_029,56,4.5
+ORD-00910,2024-05-09,BGC,Dine-in,Dessert,Cheesecake,5,90.73,0,453.65,GCash,Staff_019,60,
+ORD-00911,2024-10-07,Makati,Takeout,Appetizer,Soup of the Day,6,135.96,10,734.18,Maya,Staff_014,47,4.6
+ORD-00912,2024-02-16,Alabang,Delivery,Side Dish,Coleslaw,5,143.75,5,682.81,Debit Card,Staff_006,9,
+ORD-00913,2024-02-25,Makati,Delivery,Side Dish,Mashed Potato,4,53.99,20,172.77,Maya,Staff_012,41,2.1
+ORD-00914,2025-07-20,BGC,Takeout,Appetizer,Caesar Salad,6,191.44,0,1148.64,Maya,Staff_028,46,3.5
+ORD-00915,2024-10-26,Alabang,Delivery,Appetizer,Caesar Salad,1,151.63,20,121.3,Maya,Staff_009,31,3.6
+ORD-00916,2025-12-15,Mandaluyong,Dine-in,Beverage,Coffee,6,152.84,5,871.19,GCash,Staff_007,48,4.8
+ORD-00917,2024-05-09,Pasig,Takeout,Side Dish,Mashed Potato,5,112.54,0,562.7,Credit Card,Staff_017,53,
+ORD-00918,2025-10-15,Mandaluyong,Delivery,Main Course,Grilled Chicken,3,587.26,0,1761.78,GCash,Staff_009,32,4.9
+ORD-00919,2025-05-17,Quezon City,Takeout,Main Course,Beef Steak,6,370.46,20,1778.21,Cash,Staff_017,25,1.9
+ORD-00920,2024-04-15,Makati,Takeout,Side Dish,French Fries,4,128.99,15,438.57,Cash,Staff_029,57,3.5
+ORD-00921,2024-01-13,Mandaluyong,Delivery,Appetizer,Soup of the Day,6,146.02,0,876.12,GCash,Staff_030,25,4.8
+ORD-00922,2025-08-10,Alabang,Dine-in,Dessert,Chocolate Cake,6,99.47,0,596.82,Debit Card,Staff_001,17,4.4
+ORD-00923,2024-10-18,BGC,Dine-in,Appetizer,Soup of the Day,4,164.92,0,659.68,GCash,Staff_016,17,2.2
+ORD-00924,2025-04-25,Makati,Takeout,Appetizer,Spring Rolls,1,143.05,0,143.05,Credit Card,Staff_011,8,4.5
+ORD-00925,2025-05-05,Alabang,Dine-in,Dessert,Ice Cream,2,214.41,15,364.5,Debit Card,Staff_029,56,4.2
+ORD-00926,2025-03-27,Quezon City,Takeout,Appetizer,Garlic Bread,2,142.47,0,284.94,Debit Card,Staff_006,36,5.0
+ORD-00927,2024-12-14,Quezon City,Dine-in,Dessert,Ice Cream,5,192.21,0,961.05,Cash,Staff_002,36,2.8
+ORD-00928,2024-07-07,Makati,Takeout,Side Dish,Coleslaw,4,65.94,15,224.2,Cash,Staff_021,7,3.2
+ORD-00929,2024-02-22,Alabang,Takeout,Dessert,Chocolate Cake,5,160.6,5,762.85,Maya,Staff_008,22,4.0
+ORD-00930,2024-09-15,Quezon City,Takeout,Main Course,Pork Ribs,3,411.37,15,1048.99,Credit Card,Staff_023,31,5.0
+ORD-00931,2025-05-04,Mandaluyong,Delivery,Dessert,Leche Flan,6,135.42,5,771.89,Credit Card,Staff_010,12,4.7
+ORD-00932,2024-04-26,Alabang,Delivery,Appetizer,Caesar Salad,2,186.01,0,372.02,Maya,Staff_009,12,1.9
+ORD-00933,2024-03-07,Makati,Takeout,Side Dish,Coleslaw,5,116.33,0,581.65,Credit Card,Staff_015,33,4.8
+ORD-00934,2025-02-14,Mandaluyong,Delivery,Dessert,Ice Cream,5,133.04,0,665.2,Credit Card,Staff_014,15,4.7
+ORD-00935,2025-05-18,BGC,Takeout,Appetizer,Caesar Salad,4,115.23,15,391.78,Maya,Staff_011,43,
+ORD-00936,2024-03-16,Quezon City,Delivery,Dessert,Tiramisu,3,213.54,20,512.5,Credit Card,Staff_002,25,4.7
+ORD-00937,2025-08-13,Makati,Dine-in,Side Dish,Coleslaw,3,111.83,5,318.72,Maya,Staff_009,42,2.5
+ORD-00938,2025-10-06,Makati,Takeout,Side Dish,Steamed Rice,5,97.49,20,389.96,Maya,Staff_024,29,4.1
+ORD-00939,2025-12-03,Mandaluyong,Takeout,Main Course,Pasta Carbonara,3,474.53,5,1352.41,Debit Card,Staff_025,20,1.9
+ORD-00940,2024-02-24,Pasig,Delivery,Side Dish,Mashed Potato,3,125.21,20,300.5,Credit Card,Staff_022,41,1.4
+ORD-00941,2024-06-04,Makati,Delivery,Appetizer,Caesar Salad,4,157.92,15,536.93,Credit Card,Staff_015,6,4.7
+ORD-00942,2024-06-01,Mandaluyong,Delivery,Side Dish,Mashed Potato,6,61.47,10,331.94,GCash,Staff_022,23,1.5
+ORD-00943,2025-07-30,Makati,Dine-in,Side Dish,Steamed Rice,4,84.6,5,321.48,Cash,Staff_003,6,3.3
+ORD-00944,2024-11-07,BGC,Dine-in,Appetizer,Soup of the Day,6,108.84,10,587.74,Credit Card,Staff_011,46,3.4
+ORD-00945,2024-03-28,BGC,Delivery,Appetizer,Caesar Salad,3,157.07,0,471.21,GCash,Staff_018,55,4.9
+ORD-00946,2024-09-11,Quezon City,Dine-in,Side Dish,Steamed Rice,5,141.86,5,673.83,Credit Card,Staff_002,59,4.2
+ORD-00947,2024-05-01,Mandaluyong,Dine-in,Side Dish,Mixed Veggies,2,74.38,10,133.88,Maya,Staff_005,41,3.4
+ORD-00948,2025-07-25,Quezon City,Takeout,Dessert,Ice Cream,5,95.18,5,452.1,Cash,Staff_028,5,1.0
+ORD-00949,2025-03-02,Alabang,Takeout,Side Dish,Mixed Veggies,5,138.57,10,623.57,Debit Card,Staff_030,34,4.3
+ORD-00950,2025-09-12,Pasig,Takeout,Main Course,Pasta Carbonara,2,402.55,20,644.08,Credit Card,Staff_020,23,3.0
+ORD-00951,2025-09-02,Makati,Delivery,Main Course,Grilled Chicken,4,568.48,5,2160.22,Credit Card,Staff_001,13,2.1
+ORD-00952,2025-09-25,Alabang,Dine-in,Main Course,Grilled Chicken,5,295.35,5,1402.91,Maya,Staff_024,58,2.2
+ORD-00953,2024-08-19,Pasig,Delivery,Main Course,Pork Ribs,6,352.64,0,2115.84,Credit Card,Staff_019,30,4.4
+ORD-00954,2025-06-19,Quezon City,Delivery,Side Dish,Mashed Potato,3,122.4,0,367.2,GCash,Staff_001,7,1.9
+ORD-00955,2025-01-24,BGC,Takeout,Dessert,Tiramisu,3,93.21,0,279.63,GCash,Staff_010,39,2.5
+ORD-00956,2025-04-06,Makati,Dine-in,Appetizer,Spring Rolls,4,142.02,5,539.68,Cash,Staff_013,38,3.9
+ORD-00957,2025-03-29,Quezon City,Delivery,Side Dish,French Fries,4,127.05,10,457.38,Cash,Staff_007,7,1.2
+ORD-00958,2024-10-31,Mandaluyong,Dine-in,Beverage,Iced Tea,4,121.72,0,486.88,Debit Card,Staff_029,26,3.9
+ORD-00959,2025-08-25,Quezon City,Dine-in,Side Dish,Steamed Rice,1,100.87,10,90.78,GCash,Staff_016,46,3.6
+ORD-00960,2025-03-15,Quezon City,Takeout,Main Course,Pasta Carbonara,6,444.72,5,2534.9,Debit Card,Staff_013,6,3.2
+ORD-00961,2024-11-08,Pasig,Dine-in,Beverage,Iced Tea,1,95.57,20,76.46,Cash,Staff_013,9,2.9
+ORD-00962,2025-08-05,Alabang,Dine-in,Side Dish,Mashed Potato,3,115.15,15,293.63,Debit Card,Staff_002,35,2.6
+ORD-00963,2025-09-27,Quezon City,Dine-in,Dessert,Chocolate Cake,5,131.64,0,658.2,Maya,Staff_023,11,4.7
+ORD-00964,2024-03-02,Pasig,Takeout,Dessert,Leche Flan,1,100.7,15,85.59,Credit Card,Staff_022,58,
+ORD-00965,2025-09-16,Quezon City,Takeout,Beverage,Soda,5,71.51,10,321.8,Maya,Staff_009,56,3.3
+ORD-00966,2024-04-11,Mandaluyong,Dine-in,Appetizer,Garlic Bread,2,196.6,0,393.2,GCash,Staff_023,31,3.8
+ORD-00967,2024-07-31,Makati,Takeout,Beverage,Fresh Juice,3,152.8,5,435.48,Cash,Staff_013,51,3.3
+ORD-00968,2025-10-02,BGC,Takeout,Dessert,Tiramisu,1,159.32,10,143.39,Debit Card,Staff_011,24,2.2
+ORD-00969,2024-08-04,Quezon City,Delivery,Beverage,Fresh Juice,3,135.23,10,365.12,Debit Card,Staff_012,22,4.2
+ORD-00970,2024-09-27,Makati,Dine-in,Main Course,Beef Steak,2,334.31,0,668.62,Maya,Staff_026,25,1.0
+ORD-00971,2025-11-07,Quezon City,Takeout,Main Course,Grilled Chicken,2,501.81,0,1003.62,Credit Card,Staff_017,53,5.0
+ORD-00972,2024-03-24,BGC,Dine-in,Appetizer,Chicken Wings,3,105.58,0,316.74,Cash,Staff_028,27,4.9
+ORD-00973,2024-06-09,Mandaluyong,Takeout,Beverage,Milkshake,1,142.25,10,128.03,GCash,Staff_026,30,1.4
+ORD-00974,2024-09-02,Makati,Takeout,Beverage,Iced Tea,6,160.28,5,913.6,GCash,Staff_014,10,1.2
+ORD-00975,2024-06-26,Makati,Takeout,Beverage,Milkshake,3,84.67,15,215.91,Cash,Staff_014,40,4.9
+ORD-00976,2025-07-19,Mandaluyong,Delivery,Beverage,Fresh Juice,5,159.45,0,797.25,Maya,Staff_023,54,1.5
+ORD-00977,2024-03-17,BGC,Takeout,Appetizer,Soup of the Day,5,185.44,0,927.2,GCash,Staff_011,25,3.8
+ORD-00978,2024-06-09,Quezon City,Dine-in,Dessert,Leche Flan,5,186.38,10,838.71,Cash,Staff_005,36,2.5
+ORD-00979,2024-01-03,Mandaluyong,Takeout,Side Dish,Steamed Rice,5,93.52,5,444.22,Maya,Staff_012,44,4.5
+ORD-00980,2025-02-22,Alabang,Takeout,Appetizer,Spring Rolls,5,178.01,15,756.54,Maya,Staff_024,8,3.6
+ORD-00981,2025-04-06,Alabang,Dine-in,Dessert,Tiramisu,2,99.38,0,198.76,Debit Card,Staff_009,30,
+ORD-00982,2025-12-06,Mandaluyong,Dine-in,Dessert,Cheesecake,1,179.19,0,179.19,Credit Card,Staff_018,24,
+ORD-00983,2025-08-31,Mandaluyong,Takeout,Dessert,Tiramisu,1,93.09,15,79.13,Maya,Staff_007,49,4.6
+ORD-00984,2025-04-26,Alabang,Delivery,Beverage,Fresh Juice,4,146.02,15,496.47,GCash,Staff_016,34,
+ORD-00985,2024-10-25,Quezon City,Delivery,Appetizer,Caesar Salad,3,84.55,10,228.28,Credit Card,Staff_010,36,4.0
+ORD-00986,2024-02-03,BGC,Dine-in,Dessert,Chocolate Cake,2,99.52,20,159.23,Debit Card,Staff_009,59,5.0
+ORD-00987,2024-08-25,Pasig,Takeout,Side Dish,Steamed Rice,2,67.8,20,108.48,Cash,Staff_003,46,1.5
+ORD-00988,2024-10-22,Mandaluyong,Dine-in,Side Dish,Mashed Potato,3,75.19,20,180.46,Cash,Staff_030,12,
+ORD-00989,2025-12-24,Makati,Takeout,Main Course,Salmon Fillet,3,278.18,0,834.54,Debit Card,Staff_015,58,3.8
+ORD-00990,2024-10-16,Alabang,Delivery,Dessert,Tiramisu,5,196.81,5,934.85,Debit Card,Staff_030,28,3.1
+ORD-00991,2025-12-20,Alabang,Delivery,Appetizer,Garlic Bread,2,189.32,10,340.78,GCash,Staff_022,44,
+ORD-00992,2025-04-09,BGC,Dine-in,Beverage,Coffee,2,108.92,0,217.84,Credit Card,Staff_003,11,1.8
+ORD-00993,2024-03-13,Pasig,Delivery,Main Course,Pork Ribs,3,430.45,10,1162.21,Maya,Staff_026,6,3.4
+ORD-00994,2025-12-04,Alabang,Takeout,Dessert,Ice Cream,3,142.58,10,384.97,Maya,Staff_022,19,
+ORD-00995,2024-08-27,Makati,Dine-in,Beverage,Fresh Juice,1,97.97,0,97.97,Maya,Staff_030,8,1.5
+ORD-00996,2024-09-27,Makati,Dine-in,Appetizer,Garlic Bread,5,126.74,0,633.7,Cash,Staff_011,57,3.6
+ORD-00997,2025-10-02,BGC,Takeout,Appetizer,Caesar Salad,4,94.2,5,357.96,Cash,Staff_028,5,4.4
+ORD-00998,2025-08-26,Mandaluyong,Dine-in,Main Course,Beef Steak,5,252.36,15,1072.53,GCash,Staff_017,13,
+ORD-00999,2025-11-08,Mandaluyong,Delivery,Main Course,Salmon Fillet,2,538.11,15,914.79,GCash,Staff_029,11,2.5
+ORD-01000,2024-07-21,Mandaluyong,Delivery,Dessert,Cheesecake,6,98.22,15,500.92,GCash,Staff_004,25,4.8
+ORD-01001,2025-03-11,Alabang,Takeout,Beverage,Milkshake,1,149.51,15,127.08,Debit Card,Staff_001,60,1.2
+ORD-01002,2024-04-27,Mandaluyong,Delivery,Side Dish,Mixed Veggies,6,54.55,0,327.3,GCash,Staff_026,49,2.8
+ORD-01003,2025-07-11,Alabang,Takeout,Beverage,Soda,3,161.79,15,412.56,Maya,Staff_005,51,3.1
+ORD-01004,2024-08-18,Pasig,Dine-in,Appetizer,Caesar Salad,4,122.92,15,417.93,GCash,Staff_026,32,3.0
+ORD-01005,2025-10-25,Mandaluyong,Takeout,Appetizer,Garlic Bread,2,140.34,10,252.61,GCash,Staff_025,19,1.2
+ORD-01006,2024-06-01,Alabang,Delivery,Dessert,Ice Cream,4,127.68,20,408.58,Cash,Staff_004,15,2.2
+ORD-01007,2024-09-29,Makati,Delivery,Side Dish,Mixed Veggies,6,118.59,10,640.39,Cash,Staff_008,10,3.4
+ORD-01008,2024-05-25,Mandaluyong,Takeout,Dessert,Cheesecake,6,168.85,0,1013.1,Cash,Staff_003,17,2.1
+ORD-01009,2024-03-14,Makati,Takeout,Appetizer,Chicken Wings,5,113.78,10,512.01,Maya,Staff_006,51,
+ORD-01010,2024-03-02,Mandaluyong,Dine-in,Appetizer,Spring Rolls,1,191.2,0,191.2,Credit Card,Staff_012,56,3.6
+ORD-01011,2024-06-18,Pasig,Takeout,Beverage,Coffee,5,105.77,0,528.85,Debit Card,Staff_003,28,1.3
+ORD-01012,2024-11-10,Alabang,Takeout,Side Dish,Coleslaw,6,132.21,10,713.93,Maya,Staff_005,57,4.8
+ORD-01013,2025-09-01,Mandaluyong,Takeout,Beverage,Iced Tea,3,63.7,20,152.88,Credit Card,Staff_019,39,1.3
+ORD-01014,2025-08-05,Mandaluyong,Delivery,Beverage,Fresh Juice,1,78.76,0,78.76,Debit Card,Staff_026,5,3.8
+ORD-01015,2024-10-22,Pasig,Delivery,Dessert,Tiramisu,6,118.58,5,675.91,Maya,Staff_008,49,3.3
+ORD-01016,2025-03-25,Quezon City,Dine-in,Beverage,Coffee,5,149.61,5,710.65,GCash,Staff_025,60,1.6
+ORD-01017,2024-05-07,Quezon City,Delivery,Main Course,Grilled Chicken,4,568.71,10,2047.36,Cash,Staff_003,8,4.9
+ORD-01018,2025-04-24,BGC,Takeout,Main Course,Beef Steak,1,589.79,5,560.3,Maya,Staff_028,21,
+ORD-01019,2025-12-06,Mandaluyong,Delivery,Beverage,Coffee,1,95.4,10,85.86,Debit Card,Staff_003,55,3.7
+ORD-01020,2024-11-07,Quezon City,Takeout,Side Dish,Mixed Veggies,3,113.4,15,289.17,Debit Card,Staff_001,7,
+ORD-01021,2025-12-17,BGC,Takeout,Beverage,Iced Tea,3,95.77,0,287.31,Debit Card,Staff_024,12,2.3
+ORD-01022,2025-02-16,Quezon City,Delivery,Appetizer,Chicken Wings,4,186.44,5,708.47,Maya,Staff_001,8,4.2
+ORD-01023,2024-10-05,BGC,Takeout,Appetizer,Caesar Salad,4,195.84,0,783.36,Debit Card,Staff_024,24,
+ORD-01024,2025-05-27,Quezon City,Delivery,Side Dish,Coleslaw,1,136.71,20,109.37,Debit Card,Staff_026,9,1.9
+ORD-01025,2025-07-06,BGC,Takeout,Dessert,Leche Flan,2,174.23,0,348.46,Maya,Staff_011,21,1.5
+ORD-01026,2025-05-20,Pasig,Dine-in,Main Course,Beef Steak,6,632.96,0,3797.76,Cash,Staff_028,26,4.2
+ORD-01027,2025-03-24,Quezon City,Dine-in,Main Course,Pasta Carbonara,6,254.46,0,1526.76,Debit Card,Staff_030,49,3.8
+ORD-01028,2024-03-23,Alabang,Takeout,Dessert,Cheesecake,5,203.72,0,1018.6,Cash,Staff_020,44,3.4
+ORD-01029,2025-09-04,Makati,Delivery,Beverage,Coffee,1,76.96,15,65.42,Debit Card,Staff_003,55,4.8
+ORD-01030,2024-02-10,Alabang,Takeout,Side Dish,Coleslaw,6,54.18,10,292.57,Cash,Staff_005,56,4.2
+ORD-01031,2025-03-18,BGC,Delivery,Beverage,Milkshake,6,128.73,15,656.52,Debit Card,Staff_019,29,1.5
+ORD-01032,2024-11-26,Pasig,Dine-in,Dessert,Ice Cream,4,141.23,0,564.92,Cash,Staff_021,22,3.9
+ORD-01033,2025-09-10,Alabang,Dine-in,Side Dish,French Fries,1,104.75,15,89.04,Cash,Staff_028,49,3.3
+ORD-01034,2024-09-13,Pasig,Dine-in,Main Course,Grilled Chicken,3,284.05,20,681.72,Credit Card,Staff_015,15,
+ORD-01035,2024-01-27,Quezon City,Takeout,Main Course,Grilled Chicken,5,334.02,10,1503.09,GCash,Staff_021,13,2.0
+ORD-01036,2024-04-03,Makati,Delivery,Beverage,Milkshake,1,148.97,0,148.97,Debit Card,Staff_028,42,1.7
+ORD-01037,2024-08-22,Quezon City,Delivery,Appetizer,Caesar Salad,3,167.11,0,501.33,Debit Card,Staff_011,34,3.0
+ORD-01038,2025-11-21,Mandaluyong,Takeout,Dessert,Chocolate Cake,5,117.53,15,499.5,Maya,Staff_026,12,3.1
+ORD-01039,2025-08-12,Mandaluyong,Dine-in,Dessert,Leche Flan,5,207.73,5,986.72,Maya,Staff_022,13,4.4
+ORD-01040,2025-08-24,Makati,Delivery,Beverage,Fresh Juice,2,162.18,10,291.92,Cash,Staff_004,25,2.3
+ORD-01041,2024-01-22,Quezon City,Delivery,Dessert,Chocolate Cake,3,108.52,0,325.56,GCash,Staff_020,60,1.3
+ORD-01042,2025-11-19,Alabang,Delivery,Main Course,Grilled Chicken,5,323.6,10,1456.2,Maya,Staff_004,14,1.7
+ORD-01043,2024-10-02,Pasig,Takeout,Beverage,Coffee,6,134.03,0,804.18,Maya,Staff_002,53,
+ORD-01044,2025-08-13,Mandaluyong,Takeout,Main Course,Salmon Fillet,2,351.1,15,596.87,Debit Card,Staff_023,42,3.0
+ORD-01045,2024-02-11,BGC,Dine-in,Side Dish,Coleslaw,2,61.46,0,122.92,Debit Card,Staff_005,59,2.7
+ORD-01046,2024-06-28,Pasig,Takeout,Side Dish,Mixed Veggies,1,117.1,20,93.68,Cash,Staff_007,31,3.1
+ORD-01047,2025-04-26,Pasig,Takeout,Appetizer,Soup of the Day,6,148.08,15,755.21,Maya,Staff_030,45,3.5
+ORD-01048,2025-06-15,BGC,Dine-in,Dessert,Tiramisu,6,97.07,10,524.18,Maya,Staff_024,33,3.8
+ORD-01049,2025-10-29,Mandaluyong,Dine-in,Side Dish,French Fries,4,125.1,0,500.4,Cash,Staff_030,47,4.0
+ORD-01050,2025-03-28,BGC,Takeout,Dessert,Chocolate Cake,4,218.71,0,874.84,Credit Card,Staff_003,12,4.9
+ORD-01051,2024-10-11,Mandaluyong,Takeout,Main Course,Salmon Fillet,5,469.54,5,2230.31,Debit Card,Staff_006,38,2.5
+ORD-01052,2024-07-04,BGC,Takeout,Beverage,Milkshake,5,137.36,0,686.8,Credit Card,Staff_003,38,4.8
+ORD-01053,2025-08-22,Pasig,Dine-in,Side Dish,Mixed Veggies,5,57.31,0,286.55,Cash,Staff_023,20,1.7
+ORD-01054,2025-03-22,Alabang,Delivery,Beverage,Fresh Juice,1,140.6,10,126.54,GCash,Staff_003,41,3.7
+ORD-01055,2025-10-12,Mandaluyong,Delivery,Side Dish,Coleslaw,2,75.07,0,150.14,Cash,Staff_001,35,2.9
+ORD-01056,2025-05-18,Alabang,Takeout,Dessert,Chocolate Cake,4,115.66,20,370.11,GCash,Staff_014,47,4.0
+ORD-01057,2024-04-03,BGC,Takeout,Side Dish,Coleslaw,3,108.06,20,259.34,Maya,Staff_026,36,2.2
+ORD-01058,2025-04-26,Mandaluyong,Takeout,Side Dish,Mashed Potato,4,145.15,0,580.6,Cash,Staff_022,22,4.6
+ORD-01059,2024-12-22,Quezon City,Takeout,Main Course,Salmon Fillet,2,392.86,0,785.72,Maya,Staff_008,25,
+ORD-01060,2025-02-22,Quezon City,Delivery,Appetizer,Spring Rolls,2,160.56,0,321.12,GCash,Staff_007,54,2.3
+ORD-01061,2024-12-07,Quezon City,Takeout,Main Course,Beef Steak,3,343.81,10,928.29,GCash,Staff_002,51,2.4
+ORD-01062,2024-11-24,Quezon City,Dine-in,Beverage,Milkshake,1,94.22,0,94.22,GCash,Staff_023,35,1.0
+ORD-01063,2025-11-17,Makati,Delivery,Dessert,Leche Flan,4,99.08,0,396.32,GCash,Staff_003,19,1.3
+ORD-01064,2024-04-17,Makati,Takeout,Dessert,Tiramisu,5,115.15,20,460.6,Credit Card,Staff_013,10,4.7
+ORD-01065,2024-06-13,Pasig,Dine-in,Side Dish,Mixed Veggies,6,98.59,0,591.54,GCash,Staff_011,21,3.6
+ORD-01066,2024-12-03,Pasig,Takeout,Dessert,Chocolate Cake,1,132.68,0,132.68,Maya,Staff_021,54,2.5
+ORD-01067,2025-02-25,Mandaluyong,Takeout,Appetizer,Garlic Bread,5,159.13,15,676.3,Cash,Staff_017,23,1.7
+ORD-01068,2025-12-11,BGC,Takeout,Appetizer,Soup of the Day,4,163.21,0,652.84,GCash,Staff_007,50,2.8
+ORD-01069,2025-05-22,Mandaluyong,Dine-in,Side Dish,Steamed Rice,3,65.24,10,176.15,Maya,Staff_016,10,2.4
+ORD-01070,2024-10-22,Pasig,Takeout,Side Dish,Mashed Potato,1,106.69,0,106.69,GCash,Staff_027,27,
+ORD-01071,2025-11-09,Alabang,Takeout,Beverage,Fresh Juice,4,156.92,10,564.91,Credit Card,Staff_007,40,2.1
+ORD-01072,2025-02-14,BGC,Takeout,Side Dish,Mashed Potato,5,145.87,15,619.95,Credit Card,Staff_023,58,4.0
+ORD-01073,2025-07-17,BGC,Delivery,Main Course,Pasta Carbonara,4,317.46,0,1269.84,Debit Card,Staff_016,60,1.8
+ORD-01074,2024-02-07,Pasig,Dine-in,Main Course,Grilled Chicken,6,375.29,15,1913.98,Debit Card,Staff_020,20,4.9
+ORD-01075,2025-04-10,Makati,Delivery,Main Course,Pasta Carbonara,2,564.26,5,1072.09,GCash,Staff_023,47,3.2
+ORD-01076,2024-03-31,BGC,Dine-in,Appetizer,Chicken Wings,2,165.46,0,330.92,Maya,Staff_006,46,4.1
+ORD-01077,2024-11-18,Makati,Takeout,Dessert,Cheesecake,4,173.31,20,554.59,GCash,Staff_016,52,4.7
+ORD-01078,2024-09-15,Pasig,Delivery,Beverage,Iced Tea,5,93.2,0,466.0,Credit Card,Staff_010,59,4.8
+ORD-01079,2024-11-27,Quezon City,Dine-in,Side Dish,Coleslaw,2,85.95,0,171.9,Maya,Staff_024,18,2.4
+ORD-01080,2024-04-28,Mandaluyong,Delivery,Beverage,Fresh Juice,4,141.55,20,452.96,Cash,Staff_022,49,1.9
+ORD-01081,2025-02-17,Alabang,Delivery,Appetizer,Caesar Salad,4,119.79,15,407.29,GCash,Staff_019,9,3.4
+ORD-01082,2025-06-10,Pasig,Takeout,Side Dish,Mashed Potato,6,98.0,0,588.0,GCash,Staff_028,9,2.2
+ORD-01083,2024-01-02,Alabang,Dine-in,Side Dish,Steamed Rice,5,94.54,5,449.06,Debit Card,Staff_028,36,
+ORD-01084,2025-11-04,Makati,Dine-in,Appetizer,Caesar Salad,2,172.97,0,345.94,Debit Card,Staff_002,8,1.6
+ORD-01085,2025-07-09,BGC,Dine-in,Dessert,Ice Cream,5,153.31,20,613.24,Credit Card,Staff_015,18,4.1
+ORD-01086,2025-04-18,Makati,Delivery,Side Dish,French Fries,5,60.88,10,273.96,GCash,Staff_006,5,2.0
+ORD-01087,2025-02-27,Pasig,Dine-in,Dessert,Leche Flan,6,173.92,20,834.82,GCash,Staff_017,47,3.8
+ORD-01088,2024-02-25,Makati,Dine-in,Appetizer,Chicken Wings,5,89.84,0,449.2,Cash,Staff_001,18,3.0
+ORD-01089,2024-07-11,Alabang,Delivery,Beverage,Milkshake,2,93.67,0,187.34,Cash,Staff_003,34,4.4
+ORD-01090,2025-06-14,BGC,Dine-in,Side Dish,Coleslaw,2,132.64,0,265.28,Maya,Staff_006,57,1.5
+ORD-01091,2025-01-05,Makati,Delivery,Dessert,Ice Cream,1,205.87,0,205.87,GCash,Staff_007,29,1.8
+ORD-01092,2025-09-29,BGC,Takeout,Side Dish,Coleslaw,3,69.64,10,188.03,Debit Card,Staff_009,17,3.5
+ORD-01093,2025-05-25,Mandaluyong,Takeout,Dessert,Ice Cream,4,185.36,20,593.15,Maya,Staff_005,36,2.5
+ORD-01094,2025-10-02,Mandaluyong,Takeout,Side Dish,Coleslaw,3,112.66,0,337.98,Credit Card,Staff_029,11,4.9
+ORD-01095,2025-03-28,Pasig,Takeout,Side Dish,Mashed Potato,6,122.74,20,589.15,Maya,Staff_018,26,2.9
+ORD-01096,2024-02-22,Pasig,Takeout,Side Dish,Mashed Potato,5,139.21,5,661.25,Credit Card,Staff_019,18,2.2
+ORD-01097,2024-07-27,Quezon City,Delivery,Beverage,Soda,1,161.95,20,129.56,GCash,Staff_007,57,4.8
+ORD-01098,2024-09-30,BGC,Delivery,Side Dish,French Fries,1,113.16,5,107.5,Maya,Staff_023,42,4.6
+ORD-01099,2025-07-16,Pasig,Dine-in,Dessert,Leche Flan,6,195.64,20,939.07,GCash,Staff_004,53,
+ORD-01100,2024-05-14,Alabang,Delivery,Beverage,Milkshake,4,129.47,5,491.99,GCash,Staff_023,38,2.3
+ORD-01101,2024-10-21,Mandaluyong,Delivery,Main Course,Grilled Chicken,4,557.68,0,2230.72,Maya,Staff_025,37,4.6
+ORD-01102,2025-03-24,BGC,Delivery,Dessert,Leche Flan,3,117.66,15,300.03,GCash,Staff_003,59,2.0
+ORD-01103,2025-12-16,Alabang,Takeout,Dessert,Cheesecake,3,94.77,5,270.09,Credit Card,Staff_007,25,2.2
+ORD-01104,2025-05-11,Quezon City,Dine-in,Main Course,Grilled Chicken,2,354.25,15,602.23,Credit Card,Staff_006,53,3.7
+ORD-01105,2024-05-04,Makati,Dine-in,Beverage,Coffee,3,167.28,15,426.56,GCash,Staff_028,24,4.0
+ORD-01106,2024-01-30,Quezon City,Takeout,Side Dish,French Fries,3,103.97,0,311.91,Cash,Staff_011,50,3.4
+ORD-01107,2025-10-07,Quezon City,Takeout,Dessert,Cheesecake,5,175.01,0,875.05,Cash,Staff_025,34,2.1
+ORD-01108,2025-09-15,Mandaluyong,Dine-in,Main Course,Pork Ribs,6,309.45,10,1671.03,Credit Card,Staff_008,46,
+ORD-01109,2024-09-02,Mandaluyong,Dine-in,Side Dish,Mashed Potato,1,89.25,15,75.86,Debit Card,Staff_006,14,4.0
+ORD-01110,2025-12-27,Mandaluyong,Delivery,Beverage,Coffee,3,166.97,20,400.73,GCash,Staff_013,59,
+ORD-01111,2024-06-11,Makati,Delivery,Dessert,Cheesecake,2,166.65,0,333.3,Debit Card,Staff_021,37,2.8
+ORD-01112,2024-11-14,Alabang,Delivery,Side Dish,Steamed Rice,3,135.72,0,407.16,Debit Card,Staff_027,11,
+ORD-01113,2025-07-18,Makati,Dine-in,Side Dish,Coleslaw,5,63.39,15,269.41,GCash,Staff_019,13,2.9
+ORD-01114,2024-01-15,Makati,Takeout,Appetizer,Spring Rolls,4,140.13,0,560.52,Debit Card,Staff_010,19,1.6
+ORD-01115,2025-07-19,Alabang,Delivery,Main Course,Pork Ribs,5,286.22,20,1144.88,Debit Card,Staff_020,28,3.2
+ORD-01116,2025-02-21,Quezon City,Delivery,Side Dish,Mashed Potato,2,86.39,20,138.22,Credit Card,Staff_014,29,4.0
+ORD-01117,2024-04-05,Pasig,Dine-in,Beverage,Milkshake,4,61.27,0,245.08,Maya,Staff_017,33,2.8
+ORD-01118,2024-08-18,Pasig,Takeout,Appetizer,Caesar Salad,1,108.67,0,108.67,Debit Card,Staff_021,60,1.3
+ORD-01119,2024-04-26,Alabang,Delivery,Side Dish,Steamed Rice,2,146.4,0,292.8,Cash,Staff_010,44,4.8
+ORD-01120,2025-04-17,Pasig,Delivery,Side Dish,Mixed Veggies,2,148.19,5,281.56,Credit Card,Staff_007,37,2.1
+ORD-01121,2024-04-30,Alabang,Takeout,Beverage,Iced Tea,6,142.1,5,809.97,Cash,Staff_014,17,4.8
+ORD-01122,2025-10-25,Pasig,Takeout,Appetizer,Caesar Salad,3,170.86,5,486.95,Cash,Staff_009,54,3.8
+ORD-01123,2024-06-06,Quezon City,Takeout,Appetizer,Caesar Salad,2,96.84,0,193.68,Debit Card,Staff_027,30,3.1
+ORD-01124,2025-05-25,Pasig,Dine-in,Main Course,Beef Steak,6,313.69,5,1788.03,Maya,Staff_012,17,4.0
+ORD-01125,2024-10-25,Alabang,Dine-in,Side Dish,Mashed Potato,1,106.64,15,90.64,GCash,Staff_024,9,2.6
+ORD-01126,2025-06-05,BGC,Delivery,Main Course,Pasta Carbonara,1,476.33,20,381.06,Credit Card,Staff_008,22,1.0
+ORD-01127,2025-12-23,Alabang,Takeout,Appetizer,Garlic Bread,6,184.66,10,997.16,GCash,Staff_017,32,1.0
+ORD-01128,2024-10-06,BGC,Delivery,Main Course,Pasta Carbonara,1,308.48,0,308.48,Debit Card,Staff_001,15,3.9
+ORD-01129,2025-03-01,Alabang,Delivery,Beverage,Fresh Juice,2,147.84,5,280.9,GCash,Staff_021,48,1.9
+ORD-01130,2025-05-09,Mandaluyong,Delivery,Dessert,Ice Cream,5,212.09,15,901.38,Maya,Staff_029,24,1.7
+ORD-01131,2025-04-28,Mandaluyong,Dine-in,Beverage,Iced Tea,2,64.85,15,110.24,Credit Card,Staff_022,60,2.2
+ORD-01132,2024-09-06,Makati,Takeout,Appetizer,Chicken Wings,3,171.38,5,488.43,Maya,Staff_009,41,2.1
+ORD-01133,2025-04-12,BGC,Dine-in,Beverage,Coffee,1,87.81,5,83.42,Cash,Staff_010,46,4.2
+ORD-01134,2025-07-18,Makati,Dine-in,Appetizer,Spring Rolls,3,111.72,0,335.16,GCash,Staff_025,11,1.8
+ORD-01135,2024-05-28,Mandaluyong,Delivery,Beverage,Soda,6,88.08,0,528.48,Debit Card,Staff_006,14,
+ORD-01136,2025-01-27,Mandaluyong,Takeout,Side Dish,Steamed Rice,1,116.86,10,105.17,Debit Card,Staff_003,34,4.9
+ORD-01137,2024-07-14,Quezon City,Takeout,Side Dish,French Fries,3,101.79,20,244.3,Cash,Staff_002,11,
+ORD-01138,2025-09-05,Alabang,Delivery,Beverage,Soda,4,154.98,5,588.92,GCash,Staff_003,52,2.6
+ORD-01139,2025-06-04,Alabang,Delivery,Main Course,Pork Ribs,4,405.24,0,1620.96,Credit Card,Staff_016,12,1.2
+ORD-01140,2024-05-19,Pasig,Delivery,Appetizer,Caesar Salad,1,190.15,0,190.15,Maya,Staff_012,20,1.9
+ORD-01141,2024-03-12,Pasig,Dine-in,Side Dish,Mixed Veggies,3,138.16,20,331.58,Cash,Staff_029,6,4.9
+ORD-01142,2024-10-09,Quezon City,Delivery,Appetizer,Garlic Bread,2,84.79,5,161.1,Credit Card,Staff_024,34,3.8
+ORD-01143,2025-02-28,Pasig,Dine-in,Side Dish,Mashed Potato,6,114.85,5,654.64,Debit Card,Staff_002,16,3.5
+ORD-01144,2024-12-14,BGC,Takeout,Dessert,Cheesecake,5,103.42,15,439.54,Credit Card,Staff_020,22,1.9
+ORD-01145,2025-06-03,Mandaluyong,Delivery,Beverage,Iced Tea,2,176.21,0,352.42,GCash,Staff_025,6,3.5
+ORD-01146,2024-09-30,Alabang,Takeout,Side Dish,Steamed Rice,2,113.36,10,204.05,Cash,Staff_027,35,1.9
+ORD-01147,2024-01-03,Mandaluyong,Dine-in,Beverage,Fresh Juice,5,92.82,15,394.49,Maya,Staff_014,47,4.6
+ORD-01148,2024-10-16,Quezon City,Takeout,Dessert,Cheesecake,5,186.45,0,932.25,Credit Card,Staff_003,38,2.8
+ORD-01149,2024-11-01,Makati,Takeout,Appetizer,Caesar Salad,3,149.44,0,448.32,Credit Card,Staff_022,33,3.0
+ORD-01150,2025-08-24,BGC,Delivery,Beverage,Coffee,5,128.42,10,577.89,Credit Card,Staff_025,27,1.1
+ORD-01151,2025-08-16,Quezon City,Delivery,Side Dish,Mashed Potato,4,87.67,15,298.08,Credit Card,Staff_029,21,4.3
+ORD-01152,2025-11-06,Pasig,Dine-in,Dessert,Tiramisu,5,139.21,0,696.05,Maya,Staff_023,12,
+ORD-01153,2025-05-16,Quezon City,Takeout,Side Dish,Coleslaw,6,108.77,20,522.1,Credit Card,Staff_015,40,2.8
+ORD-01154,2024-06-01,Makati,Delivery,Dessert,Leche Flan,2,206.77,5,392.86,Credit Card,Staff_001,10,3.1
+ORD-01155,2025-04-02,Mandaluyong,Delivery,Dessert,Leche Flan,6,100.12,10,540.65,Cash,Staff_024,27,2.5
+ORD-01156,2025-07-05,Mandaluyong,Dine-in,Side Dish,Mashed Potato,6,75.16,15,383.32,GCash,Staff_022,32,1.1
+ORD-01157,2025-05-10,Mandaluyong,Delivery,Beverage,Milkshake,6,176.72,20,848.26,Credit Card,Staff_003,18,4.1
+ORD-01158,2024-12-19,Mandaluyong,Takeout,Appetizer,Soup of the Day,1,106.75,0,106.75,Cash,Staff_011,14,3.5
+ORD-01159,2024-12-06,Mandaluyong,Dine-in,Appetizer,Caesar Salad,4,128.7,0,514.8,Debit Card,Staff_019,30,1.0
+ORD-01160,2025-07-19,Pasig,Delivery,Dessert,Leche Flan,5,196.24,0,981.2,Maya,Staff_025,37,4.3
+ORD-01161,2025-07-10,Quezon City,Takeout,Side Dish,Steamed Rice,6,84.5,0,507.0,Maya,Staff_030,32,2.9
+ORD-01162,2025-01-21,Quezon City,Takeout,Dessert,Leche Flan,5,193.05,20,772.2,Maya,Staff_030,37,2.2
+ORD-01163,2025-04-11,Pasig,Dine-in,Appetizer,Chicken Wings,1,186.46,0,186.46,Debit Card,Staff_012,26,1.2
+ORD-01164,2024-11-25,Quezon City,Takeout,Dessert,Leche Flan,3,90.86,0,272.58,Debit Card,Staff_023,8,1.5
+ORD-01165,2024-07-12,BGC,Dine-in,Dessert,Cheesecake,2,204.66,15,347.92,Debit Card,Staff_022,33,2.2
+ORD-01166,2025-12-15,BGC,Dine-in,Appetizer,Spring Rolls,1,132.79,10,119.51,Credit Card,Staff_020,22,4.6
+ORD-01167,2024-09-01,Makati,Takeout,Beverage,Coffee,3,87.6,5,249.66,Maya,Staff_022,28,2.5
+ORD-01168,2025-08-08,Alabang,Delivery,Dessert,Leche Flan,2,156.89,5,298.09,Credit Card,Staff_003,11,1.9
+ORD-01169,2025-01-27,Alabang,Dine-in,Beverage,Milkshake,6,93.7,20,449.76,Debit Card,Staff_019,8,3.9
+ORD-01170,2024-08-27,BGC,Takeout,Dessert,Tiramisu,5,109.53,15,465.5,Debit Card,Staff_009,46,5.0
+ORD-01171,2025-02-24,Pasig,Takeout,Side Dish,Steamed Rice,3,65.74,15,167.64,Maya,Staff_024,29,4.8
+ORD-01172,2024-02-14,Mandaluyong,Takeout,Dessert,Cheesecake,1,168.26,0,168.26,Debit Card,Staff_027,51,
+ORD-01173,2024-11-21,Quezon City,Delivery,Dessert,Ice Cream,4,196.2,15,667.08,Maya,Staff_011,32,4.7
+ORD-01174,2025-04-29,Mandaluyong,Delivery,Main Course,Beef Steak,6,514.44,15,2623.64,GCash,Staff_015,17,3.4
+ORD-01175,2025-12-23,Mandaluyong,Takeout,Side Dish,Mashed Potato,1,91.46,10,82.31,GCash,Staff_012,23,2.3
+ORD-01176,2025-01-25,Quezon City,Dine-in,Side Dish,French Fries,1,83.02,20,66.42,GCash,Staff_024,17,1.6
+ORD-01177,2025-01-30,Makati,Dine-in,Beverage,Iced Tea,4,73.6,0,294.4,Maya,Staff_026,30,2.1
+ORD-01178,2025-11-10,Quezon City,Dine-in,Beverage,Fresh Juice,6,141.03,10,761.56,GCash,Staff_016,16,3.0
+ORD-01179,2025-10-29,Quezon City,Dine-in,Dessert,Cheesecake,3,152.27,0,456.81,GCash,Staff_012,43,4.2
+ORD-01180,2024-06-04,BGC,Delivery,Appetizer,Garlic Bread,6,150.89,15,769.54,Credit Card,Staff_016,22,4.4
+ORD-01181,2025-05-22,Makati,Takeout,Dessert,Chocolate Cake,6,174.14,15,888.11,GCash,Staff_010,38,1.6
+ORD-01182,2024-02-07,Quezon City,Dine-in,Main Course,Pork Ribs,3,414.36,0,1243.08,Debit Card,Staff_025,43,3.9
+ORD-01183,2024-05-09,Quezon City,Dine-in,Dessert,Chocolate Cake,1,121.68,0,121.68,GCash,Staff_016,36,1.5
+ORD-01184,2025-05-29,Pasig,Delivery,Main Course,Pasta Carbonara,1,301.15,10,271.03,Cash,Staff_011,38,2.1
+ORD-01185,2025-08-27,Pasig,Takeout,Dessert,Leche Flan,3,167.01,0,501.03,Credit Card,Staff_018,32,1.5
+ORD-01186,2024-12-05,BGC,Delivery,Beverage,Iced Tea,6,76.17,15,388.47,GCash,Staff_024,11,3.0
+ORD-01187,2024-04-12,BGC,Delivery,Dessert,Ice Cream,4,156.64,0,626.56,Credit Card,Staff_007,48,2.7
+ORD-01188,2025-03-26,Quezon City,Delivery,Beverage,Milkshake,2,166.9,20,267.04,Debit Card,Staff_008,8,4.8
+ORD-01189,2024-04-12,Quezon City,Takeout,Appetizer,Spring Rolls,4,97.62,0,390.48,Debit Card,Staff_019,46,3.2
+ORD-01190,2025-06-22,Mandaluyong,Delivery,Appetizer,Soup of the Day,5,99.96,0,499.8,Credit Card,Staff_006,20,4.3
+ORD-01191,2025-04-12,Makati,Takeout,Side Dish,French Fries,6,142.24,5,810.77,Cash,Staff_002,12,
+ORD-01192,2024-01-16,BGC,Delivery,Dessert,Chocolate Cake,1,157.16,0,157.16,Debit Card,Staff_023,19,4.1
+ORD-01193,2024-05-27,Alabang,Delivery,Side Dish,Steamed Rice,3,90.55,10,244.48,Maya,Staff_012,12,1.9
+ORD-01194,2025-02-23,Quezon City,Takeout,Dessert,Leche Flan,4,216.0,0,864.0,Debit Card,Staff_014,8,4.4
+ORD-01195,2025-11-01,BGC,Delivery,Appetizer,Caesar Salad,5,156.51,15,665.17,GCash,Staff_015,7,4.8
+ORD-01196,2024-06-07,Makati,Takeout,Main Course,Grilled Chicken,5,601.4,5,2856.65,Cash,Staff_029,41,
+ORD-01197,2024-03-17,BGC,Takeout,Side Dish,Steamed Rice,1,122.8,0,122.8,Debit Card,Staff_015,22,4.4
+ORD-01198,2025-04-25,Mandaluyong,Delivery,Side Dish,Mixed Veggies,2,132.13,0,264.26,Credit Card,Staff_011,20,1.6
+ORD-01199,2024-09-28,Mandaluyong,Dine-in,Appetizer,Soup of the Day,2,193.67,15,329.24,GCash,Staff_030,9,4.3
+ORD-01200,2024-12-12,BGC,Takeout,Appetizer,Garlic Bread,5,105.99,0,529.95,Debit Card,Staff_026,39,1.5
